@@ -8,7 +8,6 @@
 <meta name="theme-color" content="#0f172a">
 
 <link rel="preload" href="/img/logo.png" as="image">
-<link rel="preconnect" href="https://i.ytimg.com" crossorigin>
 <link rel="icon" type="image/png" href="/img/favicon-96x96.png" sizes="96x96">
 <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
 <link rel="shortcut icon" href="/img/favicon.ico">
@@ -75,18 +74,10 @@ h1{font-size:clamp(2.1rem,6.4vw,4rem);line-height:1.08;letter-spacing:-.025em;fo
 .stats span{color:var(--muted);font-weight:600;font-size:.9rem}
 
 /* videos */
-.head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
-.head h2{margin:0}
-.arrows{display:flex;gap:8px}
-.arrows button{width:42px;height:42px;border-radius:50%;font-size:1.4rem;line-height:1}
-#track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:12px 20px 20px;scroll-padding:0 20px;scrollbar-width:none;overscroll-behavior-x:contain}
-#track::-webkit-scrollbar{display:none}
-.vid{flex:0 0 clamp(250px,30vw,340px);scroll-snap-align:start;border-radius:20px;overflow:hidden;transition:border-color .2s}
-.vid:hover{border-color:var(--accent)}
-.vid img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:rgba(var(--rgb),.12)}
-.vid span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;padding:12px 14px 14px;font-weight:600;font-size:.95rem;line-height:1.4}
-.sk{height:230px;animation:p 1.4s ease-in-out infinite}
-@keyframes p{50%{opacity:.5}}
+#curator-feed-default-feed-layout{margin-top:6px}
+.novid{text-align:center}
+.novid .cta{margin-top:18px}
+.cc .novid{display:none}
 
 /* social */
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
@@ -139,9 +130,8 @@ footer p{color:var(--muted);font-size:.92rem}
  .dock a.on{background:rgba(var(--rgb),.22);color:var(--text)}
  footer{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
  #ck{bottom:calc(84px + env(safe-area-inset-bottom))}
- .arrows{display:none}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sk{animation:none}.btn,.links a{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.links a{transition:none}}
 @media(prefers-reduced-transparency:reduce){:root{--glass:var(--bg)}.glass,footer,.btn.alt{-webkit-backdrop-filter:none;backdrop-filter:none}}
 </style>
 </head>
@@ -180,15 +170,11 @@ footer p{color:var(--muted);font-size:.92rem}
  </section>
 
  <section id="videos">
-  <div class="head">
-   <h2>Latest videos</h2>
-   <div class="arrows">
-    <button class="glass" type="button" id="prev" aria-label="Previous videos">‹</button>
-    <button class="glass" type="button" id="next" aria-label="Next videos">›</button>
-   </div>
-  </div>
-  <div id="track" tabindex="0" aria-label="Latest videos">
-   <div class="glass vid sk"></div><div class="glass vid sk"></div><div class="glass vid sk"></div><div class="glass vid sk"></div>
+  <h2>Latest videos</h2>
+  <div id="curator-feed-default-feed-layout"><a href="https://curator.io" target="_blank" rel="noopener" class="crt-logo crt-tag">Powered by Curator.io</a></div>
+  <div class="glass card novid">
+   <p>Accept cookies to see my latest videos here, or watch them straight on YouTube.</p>
+   <div class="cta"><a class="btn" href="https://www.youtube.com/@imchecotech" target="_blank" rel="noopener">Watch on YouTube</a></div>
   </div>
  </section>
 
@@ -287,7 +273,8 @@ const K='cmb_cookie_consent',ck=$('#ck');
 function track(){
  if(window.__t)return;window.__t=1;
  (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","vhyyywg975");
- const cs=document.createElement('script');cs.src='https://cdn.curator.io/published/feff6c3b-311c-46c5-8036-6eef7b176719.js';cs.async=true;cs.charset='UTF-8';document.body.appendChild(cs);
+ document.documentElement.classList.add('cc');
+ ['112e43ea-27f3-4ffa-9b74-e359d51cf19e','feff6c3b-311c-46c5-8036-6eef7b176719'].forEach(id=>{const cs=document.createElement('script');cs.src='https://cdn.curator.io/published/'+id+'.js';cs.async=true;cs.charset='UTF-8';document.body.appendChild(cs)});
 }
 let c=null;try{c=localStorage.getItem(K)}catch(e){}
 if(c==='accepted')track();else if(!c)setTimeout(()=>ck.classList.add('show'),1200);
@@ -295,33 +282,6 @@ $('#yes').onclick=()=>{try{localStorage.setItem(K,'accepted')}catch(e){}ck.class
 $('#no').onclick=()=>{try{localStorage.setItem(K,'declined')}catch(e){}ck.classList.remove('show');if(window.__t)location.reload()};
 $('#ckset').onclick=()=>ck.classList.add('show');
 if(location.hash==='#cookies')ck.classList.add('show');
-
-/* latest videos: uploads playlist (1 quota unit vs 100 for search), cached for the session */
-const KEY="AIzaSyAn_SpxrzLDKJZGBFxjRCvfmSjLv8gJqcU",UPLOADS="UUDKKAnNFwIjGhNDvCTycanw",tr=$('#track');
-function card(v){
- const a=document.createElement('a');a.className='glass vid';a.href='https://www.youtube.com/watch?v='+v.id;a.target='_blank';a.rel='noopener';
- const i=new Image();i.src='https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg';i.width=480;i.height=360;i.alt='';i.loading='lazy';i.decoding='async';
- const s=document.createElement('span');s.textContent=v.t;
- a.append(i,s);return a;
-}
-(async()=>{
- try{
-  let d=null;try{d=JSON.parse(sessionStorage.getItem('cmb_v'))}catch(e){}
-  if(!d){
-   const r=await fetch('https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=15&playlistId='+UPLOADS+'&key='+KEY);
-   if(!r.ok)throw 0;
-   d=(await r.json()).items.map(x=>({id:x.snippet.resourceId.videoId,t:x.snippet.title})).filter(v=>v.t!=='Private video'&&v.t!=='Deleted video');
-   try{sessionStorage.setItem('cmb_v',JSON.stringify(d))}catch(e){}
-  }
-  if(!d.length)throw 0;
-  tr.replaceChildren(...d.map(card));
- }catch(e){
-  const a=document.createElement('a');a.className='btn';a.href='https://www.youtube.com/@imchecotech';a.target='_blank';a.rel='noopener';a.textContent='Watch on YouTube';
-  tr.replaceChildren(a);
- }
-})();
-$('#prev').onclick=()=>tr.scrollBy({left:-tr.clientWidth*.8,behavior:'smooth'});
-$('#next').onclick=()=>tr.scrollBy({left:tr.clientWidth*.8,behavior:'smooth'});
 </script>
 </body>
 </html>
