@@ -1,655 +1,244 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ethics & Collaboration Policy – Checo Media Blue</title>
 <meta name="description" content="Checo Media Blue ethics and collaboration policy covering sponsored content, gifted products, editorial independence, creative control, licensing and brand partnerships.">
-
-<meta property="og:title" content="Ethics & Collaboration Policy – Checo Media Blue">
-<meta property="og:description" content="How Checo Media Blue approaches brand partnerships, sponsored content, product reviews and editorial independence.">
-<meta property="og:url" content="https://checomediablue.co.uk/ethics-statement">
-
+<meta name="theme-color" content="#0f172a">
+<link rel="preload" href="/img/logo.png" as="image">
 <link rel="canonical" href="https://checomediablue.co.uk/ethics-statement">
-
 <link rel="icon" type="image/png" href="/img/favicon-96x96.png" sizes="96x96">
 <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
 <link rel="shortcut icon" href="/img/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
 <link rel="manifest" href="/img/site.webmanifest">
-
-<link rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ethics & Collaboration Policy – Checo Media Blue">
+<meta property="og:description" content="How Checo Media Blue approaches brand partnerships, sponsored content, product reviews and editorial independence.">
+<meta property="og:url" content="https://checomediablue.co.uk/ethics-statement">
+<meta property="og:image" content="https://checomediablue.co.uk/img/logo.png">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-:root {
-    --bg:#fff;
-    --text:#1f2937;
-    --muted:#6b7280;
-    --accent:#149ddd;
-    --border:#e5e7eb;
-    --card:#f3f6f9;
-}
+:root{color-scheme:dark;--bg:#0f172a;--text:#f8fafc;--muted:#cbd5e1;--accent:#38bdf8;--btn:#38bdf8;--on:#0f172a;--rgb:56,189,248;--glass:rgba(30,41,59,.5);--edge:rgba(255,255,255,.12);--shadow:0 10px 30px rgba(0,0,0,.35)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(700px 480px at 12% 6%,rgba(var(--rgb),.32),transparent 70%),radial-gradient(640px 520px at 92% 38%,rgba(37,99,235,.22),transparent 70%),radial-gradient(620px 500px at 25% 96%,rgba(var(--rgb),.22),transparent 70%)}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--btn);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.glass{background:var(--glass);border:1px solid var(--edge);box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.18);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%)}
+.card{border-radius:24px;padding:28px}
+.skip{position:absolute;left:16px;top:-80px;background:var(--btn);color:var(--on);padding:10px 16px;border-radius:10px;font-weight:700;z-index:99}
+.skip:focus{top:12px}
 
-[data-theme="dark"] {
-    --bg:#0f172a;
-    --text:#f8fafc;
-    --muted:#cbd5e1;
-    --accent:#38bdf8;
-    --border:#334155;
-    --card:#1e293b;
-}
+/* header */
+header{position:fixed;top:12px;left:12px;right:12px;z-index:50}
+.bar{max-width:1096px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 10px 8px 14px;border-radius:999px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.01em}
+.logo img{width:36px;height:36px;border-radius:10px}
+.logo b{color:var(--accent)}
+.links{display:flex;gap:4px}
+.links a{padding:8px 14px;border-radius:999px;color:var(--muted);font-weight:600;font-size:.95rem;transition:background .2s,color .2s}
+.links a:hover{color:var(--text)}
+.links a.on{background:rgba(var(--rgb),.2);color:var(--text)}
+.dock{display:none}
 
-@media (prefers-color-scheme:dark) {
-    :root:not([data-theme="light"]) {
-        --bg:#0f172a;
-        --text:#f8fafc;
-        --muted:#cbd5e1;
-        --accent:#38bdf8;
-        --border:#334155;
-        --card:#1e293b;
-    }
-}
+.btn{display:inline-block;padding:14px 26px;border-radius:16px;font-weight:800;background:var(--btn);color:var(--on);border:1px solid transparent;transition:transform .15s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 26px rgba(var(--rgb),.4)}
+.btn.alt{background:var(--glass);color:var(--text);border-color:var(--edge);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+/* footer */
+footer{margin-top:90px;padding:40px 20px calc(48px + env(safe-area-inset-bottom));text-align:center;border-top:1px solid var(--edge);background:var(--glass);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+footer img{width:64px;height:64px;border-radius:16px;margin-bottom:10px}
+footer p{color:var(--muted);font-size:.92rem}
+.fl{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin:14px 0}
+.fl a,.fl button{background:none;border:0;color:var(--muted);font-size:.92rem}
+.fl a:hover,.fl button:hover{color:var(--btn)}
 
-* {
-    box-sizing:border-box;
-    margin:0;
-    padding:0;
-}
 
-html {
-    scroll-behavior:smooth;
-    overflow-x:hidden;
+.pill{display:inline-block;padding:6px 16px;border-radius:999px;font-size:.9rem;font-weight:600;color:var(--muted)}
+.lead{margin:0 auto;color:var(--muted);font-size:1.05rem}
+.lead strong{color:var(--text)}
+main{padding-top:120px}
+.wrap.narrow{max-width:820px}
+.top{text-align:center;margin-bottom:28px}
+.top h1{font-size:clamp(1.9rem,5.2vw,3rem);line-height:1.12;letter-spacing:-.02em;font-weight:800;margin:0 auto 16px;text-wrap:balance}
+.top .lead{max-width:36em}
+.top .pill{margin-bottom:18px}
+.card{border-radius:24px;padding:28px;margin-bottom:16px}
+.card h2{font-size:1.25rem;letter-spacing:-.01em;margin-bottom:14px;color:var(--text)}
+.card p,.card li{color:var(--muted)}
+.card p+p{margin-top:12px}
+.card strong{color:var(--text)}
+.card a:not(.btn):not(.ch){color:var(--btn);font-weight:600}
+.card a:not(.btn):not(.ch):hover{text-decoration:underline}
+.card ul{padding-left:20px;display:grid;gap:10px}
+.card li::marker{color:var(--accent)}
+.note{margin-top:16px;padding:14px 16px;border-left:3px solid var(--accent);border-radius:0 12px 12px 0;background:rgba(var(--rgb),.1);color:var(--muted)}
+.chs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.ch{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;font-weight:600;color:var(--text);transition:border-color .2s}
+.ch:hover{border-color:var(--accent)}
+.ic{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:rgba(var(--rgb),.18);color:var(--btn)}
+.ic svg{width:19px;height:19px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.sign{margin-top:20px}
+@media(max-width:760px){
+ .links{display:none}
+ main{padding-top:104px}
+ .card{padding:22px}
+ .dock{display:flex;position:fixed;z-index:50;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));padding:6px;border-radius:22px;justify-content:space-between}
+ .dock a{flex:1;text-align:center;padding:11px 0;border-radius:16px;font-size:.82rem;font-weight:700;color:var(--muted)}
+ footer{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
 }
-
-body {
-    font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-    background:var(--bg);
-    color:var(--text);
-    line-height:1.6;
-    transition:background-color .3s,color .3s;
-}
-
-a {
-    color:var(--accent);
-    text-decoration:none;
-}
-
-a:hover {
-    text-decoration:underline;
-}
-
-header,
-footer {
-    text-align:center;
-    padding:24px 20px;
-    background:var(--card);
-}
-
-header {
-    border-bottom:1px solid var(--border);
-}
-
-footer {
-    border-top:2px solid var(--accent);
-}
-
-header img,
-footer img {
-    max-width:70px;
-    height:auto;
-    border-radius:8px;
-    transition:transform .2s;
-}
-
-header img:hover {
-    transform:scale(1.05);
-}
-
-header h1 {
-    margin-top:10px;
-    color:var(--accent);
-    font-size:1.6rem;
-}
-
-main {
-    max-width:860px;
-    margin:auto;
-    padding:50px 24px 60px;
-}
-
-.last-updated {
-    display:inline-block;
-    padding:5px 12px;
-    margin-bottom:24px;
-    border:1px solid var(--border);
-    border-radius:20px;
-    background:var(--card);
-    color:var(--muted);
-    font-size:.85rem;
-}
-
-h2 {
-    color:var(--accent);
-    margin:34px 0 12px;
-    font-size:1.2rem;
-}
-
-h2:first-of-type {
-    margin-top:0;
-}
-
-p,
-li {
-    margin-bottom:12px;
-    color:var(--text);
-}
-
-ul {
-    padding-left:22px;
-    margin-bottom:18px;
-}
-
-li::marker {
-    color:var(--accent);
-}
-
-strong {
-    font-weight:700;
-}
-
-.policy-note {
-    margin:20px 0;
-    padding:16px 18px;
-    border-left:3px solid var(--accent);
-    border-radius:0 10px 10px 0;
-    background:var(--card);
-}
-
-.media-kit-card {
-    margin:28px 0;
-    padding:24px;
-    border:1px solid var(--border);
-    border-radius:14px;
-    background:var(--card);
-}
-
-.media-kit-card h3 {
-    margin-bottom:8px;
-    color:var(--accent);
-    font-size:1.15rem;
-}
-
-.media-kit-card p {
-    margin-bottom:16px;
-}
-
-.media-kit-button {
-    display:inline-flex;
-    align-items:center;
-    gap:9px;
-    padding:11px 17px;
-    border-radius:8px;
-    background:var(--accent);
-    color:#fff;
-    font-weight:700;
-    text-decoration:none;
-}
-
-.media-kit-button:hover {
-    text-decoration:none;
-    opacity:.9;
-}
-
-.channel-grid {
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
-    gap:12px;
-    margin:20px 0 24px;
-}
-
-.channel-card {
-    display:flex;
-    align-items:center;
-    gap:12px;
-    padding:15px;
-    border:1px solid var(--border);
-    border-radius:10px;
-    background:var(--card);
-    color:var(--text);
-    transition:transform .2s,border-color .2s;
-}
-
-.channel-card:hover {
-    transform:translateY(-2px);
-    border-color:var(--accent);
-    text-decoration:none;
-}
-
-.channel-card i {
-    color:var(--accent);
-    font-size:1.25rem;
-    width:24px;
-    text-align:center;
-}
-
-.channel-card span {
-    font-weight:600;
-}
-
-.footer-links {
-    margin:14px 0;
-}
-
-.footer-links a {
-    margin:0 8px;
-    color:var(--muted);
-    font-size:.9rem;
-}
-
-.footer-links a:hover {
-    color:var(--accent);
-}
-
-@media (max-width:600px) {
-    main {
-        padding:35px 18px 50px;
-    }
-
-    .channel-grid {
-        grid-template-columns:1fr;
-    }
-}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.links a{transition:none}}
+@media(prefers-reduced-transparency:reduce){:root{--glass:var(--bg)}.glass,footer,.btn.alt{-webkit-backdrop-filter:none;backdrop-filter:none}}
 </style>
-
 </head>
-
 <body>
-
-<script>
-const t = localStorage.getItem('theme');
-if (t) document.documentElement.setAttribute('data-theme', t);
-</script>
+<a class="skip" href="#main">Skip to main content</a>
 
 <header>
-    <a href="/" aria-label="Back to Checo Media Blue home">
-        <img src="/img/logo.png"
-             alt="Checo Media Blue"
-             width="70"
-             height="70">
-    </a>
-
-
-<h1>Ethics & Collaboration Policy</h1>
-
-
+ <div class="bar glass">
+  <a class="logo" href="/" aria-label="Checo Media Blue home"><img src="/img/logo.png" alt="" width="36" height="36"><span>Checo <b>Media</b> Blue</span></a>
+  <nav class="links" aria-label="Main"><a href="/">Home</a><a href="/#videos">Videos</a><a href="/#social">Social</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
+ </div>
 </header>
-
-<main>
-
-
-<span class="last-updated">
-    <i class="fa-solid fa-clock"></i>
-    Last updated: September 2026
-</span>
-
-<p>
-    <strong>Thanks for your interest in working with Checo Media Blue.</strong>
-</p>
-
-<p>
-    Checo Media Blue is an independent UK-based media production company
-    founded by Sandro Pages Scott and the production home of
-    <em>I'm Checo Tech</em>.
-</p>
-
-<p>
-    The work spans technology reviews, hands-on testing, launch coverage,
-    editorial content and social-first media across YouTube, Instagram,
-    TikTok and Threads.
-</p>
-
-<p>
-    Audience trust is fundamental to the way Checo Media Blue operates.
-    This policy explains how collaborations are approached, what brands
-    can expect when working with us, and the principles that guide our
-    editorial and commercial decisions.
-</p>
-
-<h2>Core values & authenticity</h2>
-
-<ul>
-    <li>
-        Content is produced with the aim of being honest, useful,
-        transparent and relevant to the audience.
-    </li>
-
-    <li>
-        Brand partnerships help support the equipment, production time
-        and resources required to create high-quality technology media.
-    </li>
-
-    <li>
-        Payment, products or other commercial arrangements do not determine
-        the editorial opinion expressed in content.
-    </li>
-
-    <li>
-        Checo Media Blue's platforms remain independent editorial spaces
-        and are not an extension of a brand's marketing department.
-    </li>
-</ul>
-
-<h2>Sponsored content & product reviews</h2>
-
-<ul>
-    <li>
-        We work with products and services that are relevant to our
-        audience and that we can meaningfully test, use or evaluate.
-    </li>
-
-    <li>
-        Sponsored content, gifted products and other relevant commercial
-        relationships are disclosed clearly and appropriately.
-    </li>
-
-    <li>
-        YouTube's paid promotion disclosure is enabled where applicable.
-    </li>
-
-    <li>
-        Where a review involves criticism or limitations, these are
-        presented honestly and constructively.
-    </li>
-</ul>
-
-<div class="policy-note">
-    <strong>Important:</strong>
-    Receiving a product does not automatically guarantee a video,
-    article, Reel, Short or other piece of coverage. Product availability,
-    production workload, editorial relevance and existing commitments
-    all influence the publishing schedule.
-</div>
-
-<h2>Paid vs gifted collaborations</h2>
-
-<ul>
-    <li>
-        <strong>Paid collaborations:</strong>
-        Financial compensation is provided in exchange for specifically
-        agreed deliverables and terms.
-    </li>
-
-    <li>
-        <strong>Gifted or loaned products:</strong>
-        No payment is necessarily involved and there is no automatic
-        guarantee of coverage, publishing date or specific content format
-        unless agreed otherwise in writing.
-    </li>
-
-    <li>
-        Paid partnerships and previously agreed projects may receive
-        priority within the production schedule.
-    </li>
-</ul>
-
-<h2>Creative control & editorial independence</h2>
-
-<ul>
-    <li>
-        Content is produced, filmed, edited and published by
-        Checo Media Blue unless another arrangement has been agreed.
-    </li>
-
-    <li>
-        Brands may request reasonable factual corrections where information
-        is inaccurate or materially misleading.
-    </li>
-
-    <li>
-        Unless specifically agreed in writing, creative direction,
-        editorial structure and final opinions remain with
-        Checo Media Blue.
-    </li>
-
-    <li>
-        Commercial relationships do not give partners the right to require
-        a positive review or predetermined editorial conclusion.
-    </li>
-</ul>
-
-<h2>Media rights, licensing & usage</h2>
-
-<ul>
-    <li>
-        Checo Media Blue retains ownership of original content and
-        production materials unless different terms are agreed in writing.
-    </li>
-
-    <li>
-        Brands may organically share published content where appropriate,
-        with clear attribution and a direct link to the original content.
-    </li>
-
-    <li>
-        Paid advertising, boosting, whitelisting, paid social usage,
-        commercial redistribution or substantial repurposing requires
-        separate written permission and licensing terms.
-    </li>
-
-    <li>
-        Licensing periods, including 30-day, 6-month and 12-month options,
-        can be discussed as part of a campaign.
-    </li>
-</ul>
-
-<h2>Audience engagement & integrity</h2>
-
-<ul>
-    <li>
-        We do not purchase followers, views, likes, comments or other
-        artificial engagement.
-    </li>
-
-    <li>
-        Audience growth and campaign performance are never guaranteed.
-        Agreed deliverables are the basis of commercial commitments.
-    </li>
-
-    <li>
-        We do not intentionally manufacture or misrepresent audience
-        engagement or performance data.
-    </li>
-</ul>
-
-<h2>Scheduling & production lead times</h2>
-
-<ul>
-    <li>
-        A minimum production period of 14 days from receipt of a product
-        is normally required for content creation.
-    </li>
-
-    <li>
-        More complex productions, launch campaigns or projects involving
-        travel may require additional lead time.
-    </li>
-
-    <li>
-        Publishing dates are managed independently unless a specific
-        schedule has been agreed contractually.
-    </li>
-</ul>
-
-<h2>Brand suitability</h2>
-
-<p>
-    We consider collaborations based on their relevance to our audience,
-    the product or service being promoted, the proposed campaign and
-    whether the partnership can be presented authentically.
-</p>
-
-<p>
-    We reserve the right to decline collaborations where the proposed
-    product, campaign or commercial requirements are not a suitable fit
-    for Checo Media Blue or its audience.
-</p>
-
-<h2>Diversity & inclusion</h2>
-
-<p>
-    Checo Media Blue welcomes opportunities that support diverse audiences,
-    creators and perspectives. We aim to work respectfully and
-    professionally with partners, regardless of background or identity.
-</p>
-
-<h2>Transparency with our audience</h2>
-
-<p>
-    Commercial relationships should never be hidden from the audience.
-    Where applicable, sponsored, gifted, loaned or affiliate relationships
-    are disclosed in accordance with relevant platform requirements and
-    applicable advertising standards.
-</p>
-
-<!-- PUBLIC MEDIA KIT & CONTENT -->
-
-<h2>Public Media Kit & Content</h2>
-
-<p>
-    Checo Media Blue maintains a public Media Kit containing current
-    audience metrics, platform performance, content formats, audience
-    information, previous work and collaboration opportunities.
-</p>
-
-<div class="media-kit-card">
-
-    <h3>
-        <i class="fa-solid fa-chart-line"></i>
-        Media Kit, Metrics & Portfolio
-    </h3>
-
-    <p>
-        Brands, agencies and potential partners can view our current
-        public metrics, audience information, platform feeds, content
-        examples and additional media information through the official
-        Checo Media Blue Media Kit.
-    </p>
-
-    <a class="media-kit-button"
-       href="https://checomediablue.co.uk/media-kit"
-       target="_blank"
-       rel="noopener">
-        <i class="fa-solid fa-arrow-up-right-from-square"></i>
-        View Public Media Kit
-    </a>
-
-</div>
-
-<h2>Public Content & Channels</h2>
-
-<p>
-    Our public channels provide examples of the type of technology,
-    gaming and consumer electronics content produced by Checo Media Blue
-    and <em>I'm Checo Tech</em>.
-</p>
-
-<div class="channel-grid">
-
-    <a class="channel-card"
-       href="https://www.youtube.com/@imchecotech"
-       target="_blank"
-       rel="noopener">
-        <i class="fa-brands fa-youtube"></i>
-        <span>YouTube</span>
-    </a>
-
-    <a class="channel-card"
-       href="https://www.instagram.com/imchecotech/"
-       target="_blank"
-       rel="noopener">
-        <i class="fa-brands fa-instagram"></i>
-        <span>Instagram</span>
-    </a>
-
-    <a class="channel-card"
-       href="https://www.tiktok.com/@imchecotech"
-       target="_blank"
-       rel="noopener">
-        <i class="fa-brands fa-tiktok"></i>
-        <span>TikTok</span>
-    </a>
-
-    <a class="channel-card"
-       href="https://www.threads.net/@imchecotech"
-       target="_blank"
-       rel="noopener">
-        <i class="fa-brands fa-threads"></i>
-        <span>Threads</span>
-    </a>
-
-</div>
-
-<p>
-    The Media Kit and public channels are intended to provide transparent
-    examples of our work and current presence. Platform metrics can change
-    over time and should therefore be considered alongside the date on
-    which they were published.
-</p>
-
-<h2>Contact & collaboration requests</h2>
-
-<p>
-    To discuss a collaboration, campaign, product opportunity or request
-    the latest Media Kit, please contact:
-</p>
-
-<p>
-    Email:
-    <a href="mailto:mgmt@checomediablue.co.uk" style="font-weight:600;">
-        mgmt@checomediablue.co.uk
-    </a>
-</p>
-
-<p>
-    You can also return to the
-    <a href="/">Checo Media Blue website</a>
-    for further information.
-</p>
-
-<p>
-    — <strong>Sandro Pages Scott</strong><br>
-    Founder & Creator<br>
-    <strong>Checo Media Blue</strong>
-</p>
-
+<nav class="dock glass" aria-label="Quick navigation"><a href="/">Home</a><a href="/#videos">Videos</a><a href="/#social">Social</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
+
+<main id="main" class="wrap narrow">
+
+ <div class="top">
+  <span class="pill glass">Last updated: December 2026</span>
+  <h1>Ethics &amp; Collaboration Policy</h1>
+  <p class="lead"><strong>Thanks for your interest in working with Checo Media Blue.</strong><br>This page explains how I approach collaborations, what brands can expect, and the principles behind my editorial and commercial decisions.</p>
+ </div>
+
+ <div class="glass card">
+  <h2>Who we are</h2>
+  <p>Checo Media Blue is an independent UK-based media production company founded by Sandro Pages Scott and the production home of <em>I'm Checo Tech</em>.</p>
+  <p>The work spans technology reviews, hands-on testing, launch coverage, editorial content and social-first media across YouTube, Instagram, TikTok and Threads. Audience trust is fundamental to how Checo Media Blue operates.</p>
+ </div>
+
+ <div class="glass card">
+  <h2>Core values &amp; authenticity</h2>
+  <ul>
+   <li>Content aims to be honest, useful, transparent and relevant to the audience.</li>
+   <li>Brand partnerships help fund the equipment, production time and resources needed to create high-quality technology media.</li>
+   <li>Payment, products or other commercial arrangements do not determine the editorial opinion expressed in content.</li>
+   <li>Checo Media Blue's platforms remain independent editorial spaces and are not an extension of a brand's marketing department.</li>
+  </ul>
+ </div>
+
+ <div class="glass card">
+  <h2>Sponsored content &amp; product reviews</h2>
+  <ul>
+   <li>We work with products and services that are relevant to our audience and that we can meaningfully test, use or evaluate.</li>
+   <li>Sponsored content, gifted products and other relevant commercial relationships are disclosed clearly and appropriately.</li>
+   <li>YouTube's paid promotion disclosure is enabled where applicable.</li>
+   <li>Where a review involves criticism or limitations, these are presented honestly and constructively.</li>
+  </ul>
+  <div class="note"><strong>Important:</strong> receiving a product does not guarantee a video, article, Reel, Short or other coverage. Product availability, production workload, editorial relevance and existing commitments all influence the publishing schedule.</div>
+ </div>
+
+ <div class="glass card">
+  <h2>Paid vs gifted collaborations</h2>
+  <ul>
+   <li><strong>Paid collaborations:</strong> financial compensation is provided in exchange for specifically agreed deliverables and terms.</li>
+   <li><strong>Gifted or loaned products:</strong> no payment is necessarily involved, and there is no automatic guarantee of coverage, publishing date or content format unless agreed otherwise in writing.</li>
+   <li>Paid partnerships and previously agreed projects may receive priority within the production schedule.</li>
+  </ul>
+ </div>
+
+ <div class="glass card">
+  <h2>Creative control &amp; editorial independence</h2>
+  <ul>
+   <li>Content is produced, filmed, edited and published by Checo Media Blue unless another arrangement has been agreed.</li>
+   <li>Brands may request reasonable factual corrections where information is inaccurate or materially misleading.</li>
+   <li>Unless agreed in writing, creative direction, editorial structure and final opinions remain with Checo Media Blue.</li>
+   <li>Commercial relationships do not give partners the right to require a positive review or a predetermined editorial conclusion.</li>
+  </ul>
+ </div>
+
+ <div class="glass card">
+  <h2>Media rights, licensing &amp; usage</h2>
+  <ul>
+   <li>Checo Media Blue retains ownership of original content and production materials unless different terms are agreed in writing.</li>
+   <li>Brands may organically share published content where appropriate, with clear attribution and a direct link to the original.</li>
+   <li>Paid advertising, boosting, whitelisting, paid social usage, commercial redistribution or substantial repurposing requires separate written permission and licensing terms.</li>
+   <li>Licensing periods, including 30-day, 6-month and 12-month options, can be discussed as part of a campaign.</li>
+  </ul>
+ </div>
+
+ <div class="glass card">
+  <h2>Audience engagement &amp; integrity</h2>
+  <ul>
+   <li>We do not purchase followers, views, likes, comments or other artificial engagement.</li>
+   <li>Audience growth and campaign performance are never guaranteed. Agreed deliverables are the basis of commercial commitments.</li>
+   <li>We do not intentionally manufacture or misrepresent audience engagement or performance data.</li>
+  </ul>
+ </div>
+
+ <div class="glass card">
+  <h2>Scheduling &amp; production lead times</h2>
+  <ul>
+   <li>A minimum production period of 14 days from receipt of a product is normally required for content creation.</li>
+   <li>More complex productions, launch campaigns or projects involving travel may require additional lead time.</li>
+   <li>Publishing dates are managed independently unless a specific schedule has been agreed contractually.</li>
+  </ul>
+ </div>
+
+ <div class="glass card">
+  <h2>Brand suitability</h2>
+  <p>We consider collaborations based on their relevance to our audience, the product or service being promoted, the proposed campaign and whether the partnership can be presented authentically.</p>
+  <p>We reserve the right to decline collaborations where the product, campaign or commercial requirements are not a suitable fit for Checo Media Blue or its audience.</p>
+ </div>
+
+ <div class="glass card">
+  <h2>Diversity &amp; inclusion</h2>
+  <p>Checo Media Blue welcomes opportunities that support diverse audiences, creators and perspectives. We aim to work respectfully and professionally with partners, regardless of background or identity.</p>
+ </div>
+
+ <div class="glass card">
+  <h2>Transparency with our audience</h2>
+  <p>Commercial relationships should never be hidden from the audience. Where applicable, sponsored, gifted, loaned or affiliate relationships are disclosed in line with platform requirements and UK advertising rules, including the ASA's CAP Code and CMA guidance on influencer marketing.</p>
+ </div>
+
+ <div class="glass card">
+  <h2>Public media kit &amp; channels</h2>
+  <p>Checo Media Blue maintains a public media kit with current audience metrics, platform performance, content formats, previous work and collaboration opportunities. Metrics change over time, so please read them alongside the date they were published.</p>
+  <div class="cta"><a class="btn" href="/media-kit">View public media kit</a></div>
+  <div class="chs">
+   <a class="glass ch" href="https://www.youtube.com/@imchecotech" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 576 512" aria-hidden="true" fill="currentColor"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg></i>YouTube</a>
+   <a class="glass ch" href="https://www.instagram.com/imchecotech/" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></i>Instagram</a>
+   <a class="glass ch" href="https://www.tiktok.com/@imchecotech" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"/></svg></i>TikTok</a>
+   <a class="glass ch" href="https://www.threads.com/@imchecotech" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M331.5 235.7c2.2 .9 4.2 1.9 6.3 2.8c29.2 14.1 50.6 35.2 61.8 61.4c15.7 36.5 17.2 95.8-30.3 143.2c-36.2 36.2-80.3 52.5-142.6 53h-.3c-70.2-.5-124.1-24.1-160.4-70.2c-32.3-41-48.9-98.1-49.5-169.6V256v-.2C17 184.3 33.6 127.2 65.9 86.2C102.2 40.1 156.2 16.5 226.4 16h.3c70.3 .5 124.9 24 162.3 69.9c18.4 22.7 32 50 40.6 81.7l-40.4 10.8c-7.1-25.8-17.8-47.8-32.2-65.4c-29.2-35.8-73-54.2-130.5-54.6c-57 .5-100.1 18.8-128.2 54.4C72.1 146.1 58.5 194.3 58 256c.5 61.7 14.1 109.9 40.3 143.3c28 35.6 71.2 53.9 128.2 54.4c51.4-.4 85.4-12.6 113.7-40.9c32.3-32.2 31.7-71.8 21.4-95.9c-6.1-14.2-17.1-26-31.9-34.9c-3.7 26.9-11.8 48.3-24.7 64.8c-17.1 21.8-41.4 33.6-72.7 35.3c-23.6 1.3-46.3-4.4-63.9-16c-20.8-13.8-33-34.8-34.3-59.3c-2.5-48.3 35.7-83 95.2-86.4c21.1-1.2 40.9-.3 59.2 2.8c-2.4-14.8-7.3-26.6-14.6-35.2c-10-11.7-25.6-17.7-46.2-17.8H227c-16.6 0-39 4.6-53.3 26.3l-34.4-23.6c19.2-29.1 50.3-45.1 87.8-45.1h.8c62.6 .4 99.9 39.5 103.7 107.7l-.2 .2zm-156 68.8c1.3 25.1 28.4 36.8 54.6 35.3c25.6-1.4 54.6-11.4 59.5-73.2c-13.2-2.9-27.8-4.4-43.4-4.4c-4.8 0-9.6 .1-14.4 .4c-42.9 2.4-57.2 23.2-56.2 41.8l-.1 .1z"/></svg></i>Threads</a>
+   <a class="glass ch" href="https://www.linkedin.com/company/checomediablue" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg></i>LinkedIn</a>
+  </div>
+  <p>These channels show the kind of technology, gaming and consumer electronics content produced by Checo Media Blue and <em>I'm Checo Tech</em>.</p>
+ </div>
+
+ <div class="glass card">
+  <h2>Contact &amp; collaboration requests</h2>
+  <p>To discuss a collaboration, campaign or product opportunity, or to request the latest media kit, email me directly.</p>
+  <div class="cta"><a class="btn" href="mailto:mgmt@checomediablue.co.uk">mgmt@checomediablue.co.uk</a><a class="btn alt" href="/">Back to the website</a></div>
+  <p class="sign">— <strong>Sandro Pages Scott</strong><br>Founder &amp; Creator, <strong>Checo Media Blue</strong></p>
+ </div>
 
 </main>
 
 <footer>
-
-
-<img src="/img/logo.png"
-     alt="Checo Media Blue"
-     width="70"
-     height="70">
-
-<div class="footer-links">
-    <a href="/">Home</a> ·
-    <a href="/privacy-policy">Privacy Policy</a> ·
-    <a href="/terms-of-service">Terms of Service</a> ·
-    <a href="/ethics-statement">Ethics Statement</a> ·
-    <a href="/media-kit">Media Kit</a>
-</div>
-
-<p>
-    © <strong>CHECO MEDIA BLUE</strong> — All Rights Reserved
-</p>
-
-
+ <img src="/img/logo.png" alt="Checo Media Blue" width="64" height="64" loading="lazy">
+ <p>© <strong>CHECO MEDIA BLUE</strong> — All Rights Reserved</p>
+ <div class="fl">
+  <a href="/">Home</a>
+  <a href="/privacy-policy.html">Privacy Policy</a>
+  <a href="/terms-of-service.html">Terms of Service</a>
+  <a href="/ethics-statement.html">Ethics Statement</a>
+  <a href="/media-kit">Media Kit</a>
+ </div>
+ <p>Thanks for watching, I'm CheCoTech, and I'll see you on the next one. Adios.</p>
 </footer>
-
 </body>
 </html>

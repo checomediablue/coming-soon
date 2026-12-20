@@ -1,326 +1,208 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Terms of Service – Checo Media Blue</title>
 <meta name="description" content="Terms of Service for Checo Media Blue. Terms governing access to and use of the Checo Media Blue website and its content.">
-<meta property="og:title" content="Terms of Service – Checo Media Blue">
-<meta property="og:url" content="https://checomediablue.co.uk/terms-of-service">
+<meta name="theme-color" content="#0f172a">
+<link rel="preload" href="/img/logo.png" as="image">
 <link rel="canonical" href="https://checomediablue.co.uk/terms-of-service">
 <link rel="icon" type="image/png" href="/img/favicon-96x96.png" sizes="96x96">
 <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
 <link rel="shortcut icon" href="/img/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
 <link rel="manifest" href="/img/site.webmanifest">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
+<meta property="og:type" content="website">
+<meta property="og:title" content="Terms of Service – Checo Media Blue">
+<meta property="og:url" content="https://checomediablue.co.uk/terms-of-service">
+<meta property="og:image" content="https://checomediablue.co.uk/img/logo.png">
 <style>
-:root { --bg:#fff; --text:#1f2937; --muted:#6b7280; --accent:#149ddd; --border:#e5e7eb; --card:#f3f6f9; }
-[data-theme="dark"] { --bg:#0f172a; --text:#f8fafc; --muted:#cbd5e1; --accent:#38bdf8; --border:#334155; --card:#1e293b; }
-@media (prefers-color-scheme:dark) {
-    :root:not([data-theme="light"]) {
-        --bg:#0f172a;
-        --text:#f8fafc;
-        --muted:#cbd5e1;
-        --accent:#38bdf8;
-        --border:#334155;
-        --card:#1e293b;
-    }
+:root{color-scheme:dark;--bg:#0f172a;--text:#f8fafc;--muted:#cbd5e1;--accent:#38bdf8;--btn:#38bdf8;--on:#0f172a;--rgb:56,189,248;--glass:rgba(30,41,59,.5);--edge:rgba(255,255,255,.12);--shadow:0 10px 30px rgba(0,0,0,.35)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(700px 480px at 12% 6%,rgba(var(--rgb),.32),transparent 70%),radial-gradient(640px 520px at 92% 38%,rgba(37,99,235,.22),transparent 70%),radial-gradient(620px 500px at 25% 96%,rgba(var(--rgb),.22),transparent 70%)}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--btn);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.glass{background:var(--glass);border:1px solid var(--edge);box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.18);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%)}
+.card{border-radius:24px;padding:28px}
+.skip{position:absolute;left:16px;top:-80px;background:var(--btn);color:var(--on);padding:10px 16px;border-radius:10px;font-weight:700;z-index:99}
+.skip:focus{top:12px}
+
+/* header */
+header{position:fixed;top:12px;left:12px;right:12px;z-index:50}
+.bar{max-width:1096px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 10px 8px 14px;border-radius:999px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.01em}
+.logo img{width:36px;height:36px;border-radius:10px}
+.logo b{color:var(--accent)}
+.links{display:flex;gap:4px}
+.links a{padding:8px 14px;border-radius:999px;color:var(--muted);font-weight:600;font-size:.95rem;transition:background .2s,color .2s}
+.links a:hover{color:var(--text)}
+.links a.on{background:rgba(var(--rgb),.2);color:var(--text)}
+.dock{display:none}
+
+.btn{display:inline-block;padding:14px 26px;border-radius:16px;font-weight:800;background:var(--btn);color:var(--on);border:1px solid transparent;transition:transform .15s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 26px rgba(var(--rgb),.4)}
+.btn.alt{background:var(--glass);color:var(--text);border-color:var(--edge);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+/* footer */
+footer{margin-top:90px;padding:40px 20px calc(48px + env(safe-area-inset-bottom));text-align:center;border-top:1px solid var(--edge);background:var(--glass);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+footer img{width:64px;height:64px;border-radius:16px;margin-bottom:10px}
+footer p{color:var(--muted);font-size:.92rem}
+.fl{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin:14px 0}
+.fl a,.fl button{background:none;border:0;color:var(--muted);font-size:.92rem}
+.fl a:hover,.fl button:hover{color:var(--btn)}
+
+
+.pill{display:inline-block;padding:6px 16px;border-radius:999px;font-size:.9rem;font-weight:600;color:var(--muted)}
+.lead{margin:0 auto;color:var(--muted);font-size:1.05rem}
+.lead strong{color:var(--text)}
+main{padding-top:120px}
+.wrap.narrow{max-width:820px}
+.top{text-align:center;margin-bottom:28px}
+.top h1{font-size:clamp(1.9rem,5.2vw,3rem);line-height:1.12;letter-spacing:-.02em;font-weight:800;margin:0 auto 16px;text-wrap:balance}
+.top .lead{max-width:36em}
+.top .pill{margin-bottom:18px}
+.card{border-radius:24px;padding:28px;margin-bottom:16px}
+.card h2{font-size:1.25rem;letter-spacing:-.01em;margin-bottom:14px;color:var(--text)}
+.card p,.card li{color:var(--muted)}
+.card p+p{margin-top:12px}
+.card strong{color:var(--text)}
+.card a:not(.btn):not(.ch){color:var(--btn);font-weight:600}
+.card a:not(.btn):not(.ch):hover{text-decoration:underline}
+.card ul{padding-left:20px;display:grid;gap:10px}
+.card li::marker{color:var(--accent)}
+.note{margin-top:16px;padding:14px 16px;border-left:3px solid var(--accent);border-radius:0 12px 12px 0;background:rgba(var(--rgb),.1);color:var(--muted)}
+.chs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0}
+.ch{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:16px;font-weight:600;color:var(--text);transition:border-color .2s}
+.ch:hover{border-color:var(--accent)}
+.ic{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:rgba(var(--rgb),.18);color:var(--btn)}
+.ic svg{width:19px;height:19px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.sign{margin-top:20px}
+@media(max-width:760px){
+ .links{display:none}
+ main{padding-top:104px}
+ .card{padding:22px}
+ .dock{display:flex;position:fixed;z-index:50;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));padding:6px;border-radius:22px;justify-content:space-between}
+ .dock a{flex:1;text-align:center;padding:11px 0;border-radius:16px;font-size:.82rem;font-weight:700;color:var(--muted)}
+ footer{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
 }
-* { box-sizing:border-box; margin:0; padding:0; }
-body {
-    font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
-    background:var(--bg);
-    color:var(--text);
-    line-height:1.6;
-    transition:background-color .3s,color .3s;
-}
-a {
-    color:var(--accent);
-    text-decoration:none;
-}
-header, footer {
-    text-align:center;
-    padding:24px 20px;
-    border-bottom:1px solid var(--border);
-    background:var(--card);
-}
-footer {
-    border-bottom:none;
-    border-top:2px solid var(--accent);
-}
-header img, footer img {
-    max-width:70px;
-    height:auto;
-    transition:transform .2s;
-    border-radius:8px;
-}
-header img:hover {
-    transform:scale(1.05);
-}
-header h1 {
-    margin-top:10px;
-    color:var(--accent);
-    font-size:1.6rem;
-}
-main {
-    max-width:860px;
-    margin:auto;
-    padding:40px 24px;
-}
-h2 {
-    color:var(--accent);
-    margin:32px 0 12px;
-    font-size:1.2rem;
-}
-p, li {
-    margin-bottom:12px;
-    color:var(--text);
-}
-ul {
-    padding-left:22px;
-    margin-bottom:16px;
-}
-.footer-links {
-    margin:12px 0;
-}
-.footer-links a {
-    margin:0 8px;
-    color:var(--muted);
-    font-size:.9rem;
-}
-.footer-links a:hover {
-    color:var(--accent);
-}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.links a{transition:none}}
+@media(prefers-reduced-transparency:reduce){:root{--glass:var(--bg)}.glass,footer,.btn.alt{-webkit-backdrop-filter:none;backdrop-filter:none}}
 </style>
 </head>
-
 <body>
-
-<script>
-const t = localStorage.getItem('theme');
-if (t) document.documentElement.setAttribute('data-theme', t);
-</script>
+<a class="skip" href="#main">Skip to main content</a>
 
 <header>
-<img src="/img/logo.png" alt="Checo Media Blue" width="70" height="70">
-<h1>Terms of Service</h1>
+ <div class="bar glass">
+  <a class="logo" href="/" aria-label="Checo Media Blue home"><img src="/img/logo.png" alt="" width="36" height="36"><span>Checo <b>Media</b> Blue</span></a>
+  <nav class="links" aria-label="Main"><a href="/">Home</a><a href="/#videos">Videos</a><a href="/#social">Social</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
+ </div>
 </header>
+<nav class="dock glass" aria-label="Quick navigation"><a href="/">Home</a><a href="/#videos">Videos</a><a href="/#social">Social</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
 
-<main>
+<main id="main" class="wrap narrow">
 
-<p><em>Last updated: September 2026</em></p>
+ <div class="top">
+  <span class="pill glass">Last updated: December 2026</span>
+  <h1>Terms of Service</h1>
+  <p class="lead">Welcome to <strong>Checo Media Blue</strong>. These Terms explain the rules that apply when you access or use this website. By using it, you agree to comply with these Terms and with applicable laws.</p>
+  <p class="lead" style="margin-top:12px">Checo Media Blue is an independent technology media and content business. The website may contain information about our work, technology products, services, collaborations, media activities and related content.</p>
+ </div>
 
-<p>
-Welcome to <strong>Checo Media Blue</strong>. These Terms of Service explain the rules that apply when you access or use this website.
-By using the website, you agree to comply with these Terms and with applicable laws.
-</p>
+ <div class="glass card">
+  <h2>1. Use of the website</h2>
+  <p>You may use this website for lawful personal, informational and legitimate business purposes. You must not use it in a way that could damage, disrupt, overload or interfere with its operation or security.</p><p>You must not attempt to gain unauthorised access to the website, its systems, servers, accounts or connected services, or knowingly introduce malicious code, malware or other harmful material.</p><p>Automated scraping, bulk extraction, crawling or systematic collection of website content is not permitted where it places an unreasonable burden on the website, bypasses technical restrictions, or is done without appropriate permission.</p>
+ </div>
 
-<p>
-Checo Media Blue is an independent technology media and content business. The website may contain information about our work, technology products, services, collaborations, media activities and related content.
-</p>
+ <div class="glass card">
+  <h2>2. Intellectual property</h2>
+  <p>Unless otherwise stated, the content on this website is owned by or licensed to <strong>Checo Media Blue</strong>. This includes, where applicable, written material, photographs, graphics, videos, logos, branding, designs and other original media.</p><p>You may view the website for normal personal or business purposes, but you must not reproduce, redistribute, modify, republish, sell or commercially exploit our original content without prior written permission.</p><p>Nothing in these Terms transfers ownership or intellectual property rights from Checo Media Blue to you.</p>
+ </div>
 
-<h2>1. Use of the website</h2>
+ <div class="glass card">
+  <h2>3. Third-party intellectual property</h2>
+  <p>Some material on this website may belong to third parties, including manufacturers, technology companies, event organisers, social platforms or other rights holders. That material remains the property of its owner and is used where we have permission, a legitimate purpose, an applicable licence, or another lawful basis.</p>
+ </div>
 
-<p>
-You may use this website for lawful personal, informational and legitimate business purposes.
-You must not use the website in a way that could damage, disrupt, overload or interfere with its operation or security.
-</p>
+ <div class="glass card">
+  <h2>4. Website content and accuracy</h2>
+  <p>We aim to keep information on this website useful, accurate and reasonably up to date. However, technology products, specifications, prices, availability, features, software and services can change without notice.</p><p>Information on this website is for general informational purposes and should not be treated as professional, financial, legal or technical advice specific to your circumstances. Where appropriate, please verify important product, service or commercial information with the relevant manufacturer, supplier or provider before making a decision.</p><p>Audience statistics, rates and other figures on the website and in the media kit are indicative, can change over time, and do not form a binding offer. Commercial terms are agreed separately in writing.</p>
+ </div>
 
-<p>
-You must not attempt to gain unauthorised access to the website, its systems, servers, accounts or connected services.
-You must also not knowingly introduce malicious code, malware or other harmful material.
-</p>
+ <div class="glass card">
+  <h2>5. Product reviews and editorial content</h2>
+  <p>Checo Media Blue may publish reviews, opinions, demonstrations, comparisons and other editorial content about technology and consumer products. This content reflects the views and experiences of the creator at the time it was produced. Products may sometimes be supplied by manufacturers, agencies or other third parties for testing or evaluation.</p><p>Receiving a product does not automatically mean coverage will be produced, and editorial coverage is not an endorsement or a guarantee that a product suits every user.</p><p>For more on how we handle sponsored, gifted and editorial content, see our <a href="/ethics-statement.html">Ethics &amp; Collaboration Policy</a>.</p>
+ </div>
 
-<p>
-Automated scraping, bulk extraction, crawling or systematic collection of website content is not permitted where it places an unreasonable burden on the website, bypasses technical restrictions, or is undertaken without appropriate permission.
-</p>
+ <div class="glass card">
+  <h2>6. Third-party websites and services</h2>
+  <p>This website contains links, embeds and references to third-party websites and services, including YouTube, social media platforms, manufacturers, retailers and other external providers.</p><p>Third-party websites operate under their own terms, conditions and privacy policies. Checo Media Blue does not control and is not responsible for the availability, security, content or practices of external websites. Following an external link is your decision.</p>
+ </div>
 
-<h2>2. Intellectual property</h2>
+ <div class="glass card">
+  <h2>7. Website availability and security</h2>
+  <p>We aim to keep the website available and working reliably, but we do not guarantee that it will always be uninterrupted, error-free or available at all times.</p><p>We may temporarily suspend, modify or remove parts of the website where reasonably necessary for maintenance, security, technical changes or other operational reasons.</p>
+ </div>
 
-<p>
-Unless otherwise stated, the content published on this website is owned by or licensed to <strong>Checo Media Blue</strong>.
-This includes, where applicable, written material, photographs, graphics, videos, logos, branding, designs and other original media.
-</p>
+ <div class="glass card">
+  <h2>8. Limitation of liability</h2>
+  <p>To the fullest extent permitted by applicable law, Checo Media Blue will not be responsible for losses arising from your use of, or inability to use, this website where such liability can lawfully be excluded or limited. Where legally permitted, this includes indirect or consequential losses, loss of data, loss of business, loss of revenue or loss of anticipated savings.</p><p>Nothing in these Terms excludes or limits liability where doing so would be unlawful, including liability for death or personal injury caused by negligence, fraud or fraudulent misrepresentation, or any other liability that cannot legally be excluded or restricted.</p>
+ </div>
 
-<p>
-You may view and access the website for normal personal or business purposes, but you must not reproduce, redistribute, modify, republish, sell or commercially exploit our original content without prior written permission.
-</p>
+ <div class="glass card">
+  <h2>9. Your responsibility</h2>
+  <p>You are responsible for making sure your use of this website is appropriate for your own circumstances and complies with applicable laws.</p><p>Where you rely on information from the website when buying a product, using a service or making a business decision, you remain responsible for carrying out any additional checks appropriate to that decision.</p>
+ </div>
 
-<p>
-Nothing in these Terms transfers ownership or intellectual property rights from Checo Media Blue to you.
-</p>
+ <div class="glass card">
+  <h2>10. Changes to the website</h2>
+  <p>We may change, update, remove or add website content and functionality from time to time. We do not guarantee that every page or piece of information will remain available indefinitely.</p>
+ </div>
 
-<h2>3. Third-party intellectual property</h2>
+ <div class="glass card">
+  <h2>11. Changes to these Terms</h2>
+  <p>We may update these Terms of Service when necessary to reflect changes to the website, our services, technology, legal requirements or business practices.</p><p>The latest version is published on this page with the date it was last updated. Where appropriate, material changes may be highlighted on the website.</p>
+ </div>
 
-<p>
-Some material displayed on this website may belong to third parties, including manufacturers, technology companies, event organisers, social platforms or other rights holders.
-Such material remains the property of its respective owner and is used where we have permission, a legitimate purpose, an applicable licence, or another lawful basis for doing so.
-</p>
+ <div class="glass card">
+  <h2>12. Privacy</h2>
+  <p>Our handling of personal information is explained separately in our <a href="/privacy-policy.html">Privacy Policy</a>.</p>
+ </div>
 
-<h2>4. Website content and accuracy</h2>
+ <div class="glass card">
+  <h2>13. Governing law</h2>
+  <p>These Terms are governed by the laws of <strong>England and Wales</strong>.</p><p>Subject to any rights you may have under applicable law, the courts of England and Wales have jurisdiction over disputes arising in connection with these Terms or your use of this website.</p>
+ </div>
 
-<p>
-We aim to keep information on this website useful, accurate and reasonably up to date.
-However, technology products, specifications, prices, availability, features, software and services can change without notice.
-</p>
+ <div class="glass card">
+  <h2>14. Severability</h2>
+  <p>If any provision of these Terms is found to be invalid, unlawful or unenforceable, it will be interpreted or limited to the extent necessary where possible, and the remaining provisions will continue to apply.</p>
+ </div>
 
-<p>
-Information provided on this website is for general informational purposes and should not be treated as professional, financial, legal or technical advice specific to your circumstances.
-</p>
+ <div class="glass card">
+  <h2>15. Contact</h2>
+  <p>If you have a question about these Terms, the website or our services:</p><div class="cta"><a class="btn" href="mailto:mgmt@checomediablue.co.uk">mgmt@checomediablue.co.uk</a></div><p class="sign"><strong>Checo Media Blue</strong><br>Cambridge, United Kingdom</p>
+ </div>
 
-<p>
-Where appropriate, you should verify important product, service or commercial information with the relevant manufacturer, supplier or provider before making a decision.
-</p>
-
-<h2>5. Product reviews and editorial content</h2>
-
-<p>
-Checo Media Blue may publish reviews, opinions, demonstrations, comparisons and other editorial content relating to technology and consumer products.
-</p>
-
-<p>
-Our editorial content reflects the views and experiences of the creator at the time the content was produced.
-Products may sometimes be supplied by manufacturers, agencies or other third parties for testing or evaluation.
-</p>
-
-<p>
-Receiving a product does not automatically mean that coverage will be produced, and editorial coverage does not constitute an endorsement or guarantee of a product's suitability for every user.
-</p>
-
-<p>
-For more information about our approach to sponsored, gifted and editorial content, please see our
-<a href="/ethics-statement">Ethics & Collaboration Policy</a>.
-</p>
-
-<h2>6. Third-party websites and services</h2>
-
-<p>
-This website may contain links, embeds or references to third-party websites and services, including social media platforms, manufacturers, retailers and other external providers.
-</p>
-
-<p>
-Third-party websites operate under their own terms, conditions and privacy policies.
-Checo Media Blue does not control and is not responsible for the availability, security, content or practices of external websites.
-</p>
-
-<p>
-Following an external link is your decision and should be done in accordance with the terms and policies of the relevant third party.
-</p>
-
-<h2>7. Website availability and security</h2>
-
-<p>
-We aim to keep the website available and functioning reliably, but we do not guarantee that it will always be uninterrupted, error-free or available at all times.
-</p>
-
-<p>
-We may temporarily suspend, modify or remove parts of the website where reasonably necessary for maintenance, security, technical changes or other operational reasons.
-</p>
-
-<h2>8. Limitation of liability</h2>
-
-<p>
-To the fullest extent permitted by applicable law, Checo Media Blue will not be responsible for losses arising from your use of, or inability to use, this website where such liability can lawfully be excluded or limited.
-</p>
-
-<p>
-This includes, where legally permitted, indirect or consequential losses, loss of data, loss of business, loss of revenue or loss of anticipated savings.
-</p>
-
-<p>
-Nothing in these Terms excludes or limits liability where doing so would be unlawful, including liability for death or personal injury caused by negligence, fraud or fraudulent misrepresentation, or any other liability that cannot legally be excluded or restricted.
-</p>
-
-<h2>9. Your responsibility</h2>
-
-<p>
-You are responsible for ensuring that your use of this website is appropriate for your own circumstances and complies with applicable laws.
-</p>
-
-<p>
-Where you rely on information published on the website when purchasing a product, using a service or making a business decision, you remain responsible for carrying out any additional checks appropriate to that decision.
-</p>
-
-<h2>10. Changes to the website</h2>
-
-<p>
-We may change, update, remove or add website content and functionality from time to time.
-We do not guarantee that every page or piece of information will remain available indefinitely.
-</p>
-
-<h2>11. Changes to these Terms</h2>
-
-<p>
-We may update these Terms of Service when necessary to reflect changes to the website, our services, technology, legal requirements or business practices.
-</p>
-
-<p>
-The latest version will be published on this page and will show the date on which it was last updated.
-</p>
-
-<p>
-Where appropriate, material changes may be highlighted on the website.
-</p>
-
-<h2>12. Privacy</h2>
-
-<p>
-Our handling of personal information is explained separately in our
-<a href="/privacy-policy">Privacy Policy</a>.
-</p>
-
-<h2>13. Governing law</h2>
-
-<p>
-These Terms are governed by the laws of <strong>England and Wales</strong>.
-</p>
-
-<p>
-Subject to any rights you may have under applicable law, the courts of England and Wales will have jurisdiction over disputes arising in connection with these Terms or your use of this website.
-</p>
-
-<h2>14. Severability</h2>
-
-<p>
-If any provision of these Terms is found to be invalid, unlawful or unenforceable, that provision will be interpreted or limited to the extent necessary where possible, and the remaining provisions will continue to apply.
-</p>
-
-<h2>15. Contact</h2>
-
-<p>
-If you have a question about these Terms, the website or our services, please contact:
-</p>
-
-<p>
-Email:
-<a href="mailto:mgmt@checomediablue.co.uk" style="font-weight:600;">
-mgmt@checomediablue.co.uk
-</a>
-</p>
-
-<p>
-<strong>Checo Media Blue</strong><br>
-Cambridge, United Kingdom
-</p>
-
-</main>
+ </main>
 
 <footer>
-
-<img src="/img/logo.png" alt="Checo Media Blue" width="70" height="70">
-
-<div class="footer-links">
-<a href="/">Home</a> ·
-<a href="/privacy-policy">Privacy Policy</a> ·
-<a href="/terms-of-service">Terms of Service</a> ·
-<a href="/ethics-statement">Ethics Statement</a>
-</div>
-
+ <img src="/img/logo.png" alt="Checo Media Blue" width="64" height="64" loading="lazy">
+ <p>© <strong>CHECO MEDIA BLUE</strong> — All Rights Reserved</p>
+ <div class="fl">
+  <a href="/">Home</a>
+  <a href="/privacy-policy.html">Privacy Policy</a>
+  <a href="/terms-of-service.html">Terms of Service</a>
+  <a href="/ethics-statement.html">Ethics Statement</a>
+  <a href="/media-kit">Media Kit</a>
+  <a href="/#cookies">Cookie settings</a>
+ </div>
+ <p>Thanks for watching, I'm CheCoTech, and I'll see you on the next one. Adios.</p>
 </footer>
-
 </body>
 </html>
-

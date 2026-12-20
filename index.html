@@ -1,806 +1,327 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Checo Media Blue – Tech Content & Media Production</title>
-    <meta name="description" content="Real tech reviews. No fluff. Honest testing, clean visuals and media production by Checo Media Blue.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Checo Media Blue – Tech Content & Media Production</title>
+<meta name="description" content="Real tech reviews. No fluff. Honest testing, clean visuals and media production by Checo Media Blue.">
+<meta name="theme-color" content="#0f172a">
 
-    <!-- Preloads -->
-    <link rel="preload" href="/img/logo.png" as="image">
-    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" as="style">
+<link rel="preload" href="/img/logo.png" as="image">
+<link rel="preconnect" href="https://i.ytimg.com" crossorigin>
+<link rel="icon" type="image/png" href="/img/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+<link rel="shortcut icon" href="/img/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="checomediablue">
+<link rel="manifest" href="/img/site.webmanifest">
+<link rel="canonical" href="https://checomediablue.co.uk/">
 
-    <!-- Favicons -->
-    <link rel="icon" type="image/png" href="/img/favicon-96x96.png" sizes="96x96">
-    <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
-    <link rel="shortcut icon" href="/img/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
-    <meta name="apple-mobile-web-app-title" content="checomediablue">
-    <link rel="manifest" href="/img/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Checo Media Blue – Tech Content & Media Production">
+<meta property="og:description" content="Real tech reviews. No fluff. Honest testing, clean visuals and media production by Checo Media Blue.">
+<meta property="og:url" content="https://checomediablue.co.uk">
+<meta property="og:image" content="https://checomediablue.co.uk/img/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Checo Media Blue – Tech Content & Media Production">
+<meta name="twitter:description" content="Tech reviews, deep dives & media production – smartphones, laptops, AI and consumer tech.">
+<meta name="twitter:image" content="https://checomediablue.co.uk/img/logo.png">
 
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{color-scheme:dark;--bg:#0f172a;--text:#f8fafc;--muted:#cbd5e1;--accent:#38bdf8;--btn:#38bdf8;--on:#0f172a;--rgb:56,189,248;--glass:rgba(30,41,59,.5);--edge:rgba(255,255,255,.12);--shadow:0 10px 30px rgba(0,0,0,.35)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(700px 480px at 12% 6%,rgba(var(--rgb),.32),transparent 70%),radial-gradient(640px 520px at 92% 38%,rgba(37,99,235,.22),transparent 70%),radial-gradient(620px 500px at 25% 96%,rgba(var(--rgb),.22),transparent 70%)}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--btn);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.glass{background:var(--glass);border:1px solid var(--edge);box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.18);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%)}
+.card{border-radius:24px;padding:28px}
+.skip{position:absolute;left:16px;top:-80px;background:var(--btn);color:var(--on);padding:10px 16px;border-radius:10px;font-weight:700;z-index:99}
+.skip:focus{top:12px}
 
-    <!-- Swiper CSS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+/* header */
+header{position:fixed;top:12px;left:12px;right:12px;z-index:50}
+.bar{max-width:1096px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 10px 8px 14px;border-radius:999px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.01em}
+.logo img{width:36px;height:36px;border-radius:10px}
+.logo b{color:var(--accent)}
+.links{display:flex;gap:4px}
+.links a{padding:8px 14px;border-radius:999px;color:var(--muted);font-weight:600;font-size:.95rem;transition:background .2s,color .2s}
+.links a:hover{color:var(--text)}
+.links a.on{background:rgba(var(--rgb),.2);color:var(--text)}
+.dock{display:none}
 
-    <!-- OG / Twitter -->
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Checo Media Blue – Tech Content & Media Production">
-    <meta property="og:description" content="Real tech reviews. No fluff. Honest testing, clean visuals and media production by Checo Media Blue.">
-    <meta property="og:url" content="https://checomediablue.co.uk">
-    <meta property="og:image" content="https://checomediablue.co.uk/img/logo.png">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Checo Media Blue – Tech Content & Media Production">
-    <meta name="twitter:description" content="Tech reviews, deep dives & media production – smartphones, laptops, AI and consumer tech.">
-    <meta name="twitter:image" content="https://checomediablue.co.uk/img/logo.png">
-    <link rel="canonical" href="https://checomediablue.co.uk/">
+/* sections */
+section{padding:84px 0 0;scroll-margin-top:20px}
+h2{font-size:1.7rem;letter-spacing:-.01em;margin-bottom:18px}
+#home{padding-top:130px;text-align:center}
+.pill{display:inline-block;padding:6px 16px;border-radius:999px;font-size:.9rem;font-weight:600;color:var(--muted);margin-bottom:22px}
+h1{font-size:clamp(2.1rem,6.4vw,4rem);line-height:1.08;letter-spacing:-.025em;font-weight:800;max-width:15em;margin:0 auto 18px;text-wrap:balance}
+.lead{max-width:34em;margin:0 auto;color:var(--muted);font-size:1.08rem}
+.lead strong{color:var(--text)}
+.cta{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;padding:14px 26px;border-radius:16px;font-weight:800;background:var(--btn);color:var(--on);border:1px solid transparent;transition:transform .15s,box-shadow .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 26px rgba(var(--rgb),.4)}
+.btn.alt{background:var(--glass);color:var(--text);border-color:var(--edge);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
 
-    <style>
-        :root {
-            --bg:#fff; --card:#f3f6f9; --text:#1f2937; --muted:#4b5563;
-            --accent:#149ddd; --border:#e5e7eb; --header-bg:rgba(255,255,255,.95);
-            --modal-bg:#ffffff; --modal-surface:#f8fafc; --modal-border:#e5e7eb;
-            --modal-text:#1f2937; --modal-muted:#6b7280; --modal-heading:#149ddd;
-        }
-        [data-theme="dark"] {
-            --bg:#0f172a; --card:#1e293b; --text:#f8fafc; --muted:#cbd5e1;
-            --accent:#38bdf8; --border:#334155; --header-bg:rgba(15,23,42,.95);
-            --modal-bg:#0f172a; --modal-surface:#1e293b; --modal-border:#334155;
-            --modal-text:#f8fafc; --modal-muted:#94a3b8; --modal-heading:#38bdf8;
-        }
-        @media (prefers-color-scheme:dark) {
-            :root:not([data-theme="light"]) {
-                --bg:#0f172a; --card:#1e293b; --text:#f8fafc; --muted:#cbd5e1;
-                --accent:#38bdf8; --border:#334155; --header-bg:rgba(15,23,42,.95);
-                --modal-bg:#0f172a; --modal-surface:#1e293b; --modal-border:#334155;
-                --modal-text:#f8fafc; --modal-muted:#94a3b8; --modal-heading:#38bdf8;
-            }
-        }
+/* stats */
+#stats{padding-top:56px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;border-radius:24px;padding:22px}
+.stats div{text-align:center}
+.stats b{display:block;font-size:clamp(1.4rem,3.6vw,2.2rem);font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stats span{color:var(--muted);font-weight:600;font-size:.9rem}
 
-        /* Skip link */
-        .skip-link {
-            position:absolute; top:-100px; left:16px; background:var(--accent); color:#fff;
-            padding:10px 18px; border-radius:8px; font-weight:700; z-index:9999;
-            transition:top .2s; text-decoration:none;
-        }
-        .skip-link:focus { top:16px; }
+/* videos */
+.head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+.head h2{margin:0}
+.arrows{display:flex;gap:8px}
+.arrows button{width:42px;height:42px;border-radius:50%;font-size:1.4rem;line-height:1}
+#track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:12px 20px 20px;scroll-padding:0 20px;scrollbar-width:none;overscroll-behavior-x:contain}
+#track::-webkit-scrollbar{display:none}
+.vid{flex:0 0 clamp(250px,30vw,340px);scroll-snap-align:start;border-radius:20px;overflow:hidden;transition:border-color .2s}
+.vid:hover{border-color:var(--accent)}
+.vid img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:rgba(var(--rgb),.12)}
+.vid span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;padding:12px 14px 14px;font-weight:600;font-size:.95rem;line-height:1.4}
+.sk{height:230px;animation:p 1.4s ease-in-out infinite}
+@keyframes p{50%{opacity:.5}}
 
-        /* Cookie banner */
-        #cookie-banner {
-            position:fixed; bottom:0; left:0; right:0; z-index:9000;
-            background:var(--card); border-top:1px solid var(--border);
-            padding:16px 24px; display:flex; align-items:center; justify-content:space-between;
-            gap:16px; flex-wrap:wrap; box-shadow:0 -4px 20px rgba(0,0,0,.08);
-            transform:translateY(100%); transition:transform .4s ease;
-        }
-        #cookie-banner.show { transform:translateY(0); }
-        #cookie-banner p { margin:0; font-size:.9rem; color:var(--muted); max-width:700px; }
-        #cookie-banner a { color:var(--accent); cursor:pointer; }
-        .cookie-btns { display:flex; gap:10px; flex-shrink:0; }
-        .cookie-btns button {
-            padding:10px 20px; border-radius:10px; font-weight:700; cursor:pointer;
-            border:none; font-size:.9rem; transition:transform .2s;
-        }
-        .cookie-btns button:hover { transform:translateY(-1px); }
-        #cookie-accept { background:var(--accent); color:#fff; }
-        #cookie-decline { background:var(--border); color:var(--text); }
+/* social */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.tile{display:flex;align-items:center;gap:14px;border-radius:20px;padding:16px 18px;transition:border-color .2s}
+.ic{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:rgba(var(--rgb),.18);color:var(--btn)}
+.ic svg{width:22px;height:22px}
+.tile em{font-style:normal;min-width:0}
+.tile:hover .ic{background:var(--btn);color:var(--on)}
+.tile:hover{border-color:var(--accent)}
+.tile b{display:block;font-size:1.05rem;line-height:1.3}
+.tile span{display:block;color:var(--muted);font-size:.9rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#curator-feed-instagram-layout{margin-top:20px}
 
-        * { box-sizing:border-box; margin:0; padding:0; }
-        html { scroll-behavior:smooth; scroll-padding-top:90px; max-width:100%; overflow-x:hidden; }
-        body {
-            font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-            background:var(--bg); color:var(--text); line-height:1.6;
-            max-width:100%; overflow-x:hidden;
-            transition:background-color .3s ease,color .3s ease;
-        }
-        a { text-decoration:none; color:inherit; }
-        .container { max-width:1200px; margin:auto; padding:24px; }
+/* about + contact */
+.cols{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}
+.card p+p{margin-top:14px}
+.card p{color:var(--muted)}
+.card p strong,.card li strong{color:var(--text)}
+.how{list-style:none;display:grid;gap:16px}
+.how span{display:block;color:var(--muted);font-size:.95rem}
+.how+p{margin-top:0}
+#contact .card{text-align:center;max-width:720px;margin:auto}
+#contact .cta{margin-top:22px}
 
-        header {
-            position:fixed; top:0; left:0; right:0; z-index:100;
-            background:var(--header-bg); backdrop-filter:blur(10px);
-            border-bottom:1px solid var(--border); transition:all .3s ease;
-        }
-        @media (max-width:768px) { header { position:sticky; } }
+/* footer */
+footer{margin-top:90px;padding:40px 20px calc(48px + env(safe-area-inset-bottom));text-align:center;border-top:1px solid var(--edge);background:var(--glass);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+footer img{width:64px;height:64px;border-radius:16px;margin-bottom:10px}
+footer p{color:var(--muted);font-size:.92rem}
+.fl{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin:14px 0}
+.fl a,.fl button{background:none;border:0;color:var(--muted);font-size:.92rem}
+.fl a:hover,.fl button:hover{color:var(--btn)}
 
-        nav { display:flex; align-items:center; justify-content:space-between; padding:16px 0; }
-        .logo { display:flex; align-items:center; gap:10px; font-weight:800; color:var(--text); }
-        .logo img { height:42px; width:42px; border-radius:10px; transition:transform .25s ease; }
-        .logo img:hover { transform:scale(1.05); }
+/* cookies */
+#ck{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;max-width:760px;margin:auto;border-radius:20px;padding:16px 18px;display:none;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#ck.show{display:flex}
+#ck p{flex:1 1 320px;font-size:.88rem;color:var(--muted)}
+#ck a{color:var(--btn);font-weight:600}
+#ck .btn{padding:10px 20px;border-radius:12px;font-size:.9rem}
 
-        .nav-links { display:flex; gap:22px; }
-        .nav-links a { color:var(--muted); font-weight:500; position:relative; transition:color .2s; padding:8px 0; }
-        .nav-links a:hover { color:var(--accent); }
-        .nav-links a.active { color:var(--accent); font-weight:700; }
-        .nav-links a.active::after {
-            content:""; position:absolute; left:0; bottom:0;
-            width:100%; height:2px; background:var(--accent); border-radius:2px;
-        }
-
-        .menu-toggle { display:none; font-size:1.6rem; color:var(--accent); cursor:pointer; }
-
-        .theme-controls { display:flex; align-items:center; gap:12px; }
-        #themeToggle {
-            width:54px; height:30px; background:rgba(118,118,128,.3); border-radius:15px;
-            position:relative; cursor:pointer; transition:all .4s cubic-bezier(.4,0,.2,1);
-            padding:0; border:1px solid rgba(255,255,255,.2); backdrop-filter:blur(20px);
-            box-shadow:0 1px 3px rgba(0,0,0,.1),inset 0 1px 0 rgba(255,255,255,.1);
-        }
-        #themeToggle:hover { background:rgba(118,118,128,.4); transform:scale(1.02); }
-        #themeToggle:active { transform:scale(.98); }
-        #themeToggle:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
-        [data-theme="dark"] #themeToggle { background:rgba(44,44,66,.7); }
-        #themeToggle::before {
-            content:''; position:absolute; top:2px; left:2px;
-            width:26px; height:26px; background:var(--accent); border-radius:13px;
-            transition:all .4s cubic-bezier(.4,0,.2,1); z-index:1;
-            box-shadow:0 2px 8px rgba(20,157,221,.4);
-        }
-        [data-theme="dark"] #themeToggle::before { transform:translateX(24px); }
-        #themeToggle .sun, #themeToggle .moon {
-            position:absolute; top:50%; font-size:12px; color:var(--accent);
-            transform:translateY(-50%); z-index:2; transition:all .4s cubic-bezier(.4,0,.2,1);
-        }
-        #themeToggle .sun { right:8px; opacity:1; }
-        #themeToggle .moon { left:8px; opacity:0; }
-        [data-theme="dark"] #themeToggle .sun { opacity:0; }
-        [data-theme="dark"] #themeToggle .moon { opacity:1; }
-
-        section {
-            padding:120px 0 80px; opacity:0; transform:translateY(28px);
-            transition:opacity .8s ease,transform .8s ease;
-        }
-        @media (prefers-reduced-motion:reduce) { section { transition:none; } }
-        section.show { opacity:1; transform:none; }
-        section h2 { font-size:1.8rem; margin-bottom:20px; }
-
-        #home { padding:140px 0 80px; text-align:center; opacity:1; transform:none; }
-        .hero { max-width:800px; margin:0 auto; }
-        .hero-socials { display:flex; justify-content:center; gap:18px; margin-bottom:22px; }
-        .hero-socials a { font-size:1.4rem; color:var(--accent); transition:transform .2s; }
-        .hero-socials a:hover { transform:translateY(-3px); }
-        .hero h1 { font-size:clamp(36px,5vw,64px); line-height:1.1; margin-bottom:18px; }
-        .hero p { max-width:760px; margin:auto; color:var(--muted); }
-        .cta {
-            display:inline-block; margin-top:32px; padding:14px 30px;
-            background:var(--accent); color:#fff; border-radius:14px; font-weight:800;
-            transition:transform .2s ease,box-shadow .2s ease;
-        }
-        .cta:hover { transform:translateY(-2px); box-shadow:0 10px 26px rgba(56,189,248,.35); }
-
-        .card {
-            background:var(--card); border:1px solid var(--border);
-            border-radius:20px; padding:26px; transition:all .3s ease;
-        }
-
-        .stats {
-            display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr));
-            gap:28px; text-align:center;
-        }
-        .stats-item i { display:block; font-size:2rem; margin-bottom:8px; color:var(--accent); }
-        .stats-item span { font-size:2.2rem; font-weight:900; display:block; margin-top:4px; }
-        .stats-item p { color:var(--muted); margin-top:6px; font-weight:600; font-size:.9rem; }
-
-        #videos { overflow-x:hidden; }
-        .latest-videos-swiper {
-            position:relative; width:100%; max-width:1100px;
-            margin:auto; padding:40px 0; overflow:visible;
-        }
-        .swiper-slide { display:flex; flex-direction:column; align-items:center; }
-        .swiper-slide img { width:100%; border-radius:12px; cursor:pointer; transition:transform .3s ease; }
-        .swiper-slide img:hover { transform:scale(1.05); }
-        .video-title { margin-top:10px; font-weight:600; font-size:14px; text-align:center; color:var(--text); }
-
-        .crt-panel-arrow {
-            width:40px; height:40px; background:#fff; border-radius:999px;
-            display:flex; justify-content:center; align-items:center; color:#6b7280;
-            position:absolute; top:50%; transform:translateY(-50%); cursor:pointer;
-            box-shadow:0 4px 12px rgba(0,0,0,.12); border:1px solid rgba(148,163,184,.4); z-index:10;
-        }
-        .swiper-button-prev.crt-panel-prev { left:-50px; }
-        .swiper-button-next.crt-panel-next { right:-50px; }
-        .crt-panel-arrow svg { width:24px; height:24px; }
-        .swiper-pagination { margin-top:20px; }
-
-        footer {
-            background:var(--card); border-top:2px solid var(--accent);
-            text-align:center; padding:44px 20px; transition:all .3s ease;
-        }
-        footer img { max-width:90px; margin-bottom:10px; }
-        .footer-links { margin:15px 0; display:flex; justify-content:center; align-items:center; gap:6px; flex-wrap:wrap; }
-        .footer-links a, .footer-links button {
-            color:var(--muted); opacity:.7; font-size:.9rem;
-            transition:color .2s, opacity .2s;
-        }
-        .footer-links a:hover, .footer-links button:hover { color:var(--accent); opacity:1; }
-        .footer-links .sep { color:var(--muted); opacity:.4; font-size:.9rem; }
-        .footer-links button {
-            background:none; border:none; cursor:pointer; font-family:inherit; padding:0;
-        }
-        .footer-socials { display:flex; justify-content:center; gap:18px; margin-top:14px; }
-        .footer-socials a { color:var(--muted); font-size:1.2rem; transition:color .2s; }
-        .footer-socials a:hover { color:var(--accent); }
-
-        #backToTop {
-            position:fixed; right:20px; bottom:80px; width:52px; height:52px;
-            border-radius:50%; background:var(--accent); color:#fff;
-            display:flex; align-items:center; justify-content:center; font-size:1.2rem;
-            opacity:0; pointer-events:none; transition:.3s;
-            box-shadow:0 10px 25px rgba(56,189,248,.35); z-index:99; cursor:pointer; border:none;
-        }
-        #backToTop.show { opacity:1; pointer-events:auto; }
-
-        @media (max-width:768px) {
-            html { scroll-padding-top:70px; }
-            .menu-toggle { display:block; z-index:102; }
-            .nav-links {
-                position:fixed; top:0; right:-100%; height:100vh; width:260px;
-                background:var(--header-bg); backdrop-filter:blur(14px);
-                padding:80px 24px; display:flex; flex-direction:column; gap:26px;
-                transition:right .35s ease; box-shadow:-10px 0 30px rgba(0,0,0,.1); z-index:101;
-            }
-            .nav-links.show { right:0; }
-            #home { padding-top:90px; }
-            section { padding-top:100px; }
-            .swiper-button-prev.crt-panel-prev { left:-30px; }
-            .swiper-button-next.crt-panel-next { right:-30px; }
-        }
-
-        #about .card p { margin-bottom:1rem; }
-        #about .card p:last-child { margin-bottom:0; }
-
-        /* ── MODAL SYSTEM ── */
-        .modal-overlay {
-            position:fixed; inset:0; z-index:9500;
-            background:rgba(0,0,0,0.6);
-            backdrop-filter:blur(8px);
-            -webkit-backdrop-filter:blur(8px);
-            display:flex; align-items:center; justify-content:center;
-            padding:20px;
-            opacity:0; pointer-events:none;
-            transition:opacity .3s ease;
-        }
-        .modal-overlay.active { opacity:1; pointer-events:all; }
-
-        .modal-box {
-            background:var(--modal-bg);
-            border:1px solid var(--modal-border);
-            border-radius:20px;
-            width:100%; max-width:700px;
-            max-height:88vh;
-            display:flex; flex-direction:column;
-            transform:translateY(32px) scale(0.97);
-            transition:transform .35s cubic-bezier(.34,1.56,.64,1);
-            overflow:hidden;
-            box-shadow:0 32px 80px rgba(0,0,0,0.25);
-        }
-        .modal-overlay.active .modal-box {
-            transform:translateY(0) scale(1);
-        }
-
-        .modal-header {
-            display:flex; align-items:center; justify-content:space-between;
-            padding:24px 28px 18px;
-            border-bottom:1px solid var(--modal-border);
-            flex-shrink:0;
-            position:sticky; top:0;
-            background:var(--modal-bg);
-            z-index:2;
-        }
-
-        .modal-header-left { display:flex; align-items:center; gap:12px; }
-
-        .modal-icon {
-            width:38px; height:38px; border-radius:10px;
-            background:var(--accent); display:flex; align-items:center;
-            justify-content:center; color:#fff; font-size:16px; flex-shrink:0;
-        }
-
-        .modal-title {
-            font-size:1.1rem; font-weight:800; color:var(--modal-text);
-            letter-spacing:-0.01em;
-        }
-
-        .modal-subtitle {
-            font-size:.75rem; color:var(--modal-muted); margin-top:1px;
-        }
-
-        .modal-close {
-            width:34px; height:34px; border-radius:8px;
-            background:var(--modal-surface); border:1px solid var(--modal-border);
-            color:var(--modal-muted); cursor:pointer;
-            display:flex; align-items:center; justify-content:center;
-            font-size:14px; transition:background .2s, color .2s, transform .2s;
-            flex-shrink:0;
-        }
-        .modal-close:hover {
-            background:var(--accent); color:#fff;
-            border-color:var(--accent); transform:scale(1.05);
-        }
-
-        .modal-body {
-            overflow-y:auto; padding:24px 28px 32px; flex:1;
-            scrollbar-width:thin;
-            scrollbar-color:var(--accent) transparent;
-        }
-        .modal-body::-webkit-scrollbar { width:4px; }
-        .modal-body::-webkit-scrollbar-track { background:transparent; }
-        .modal-body::-webkit-scrollbar-thumb { background:var(--accent); border-radius:2px; }
-
-        .modal-updated {
-            display:inline-flex; align-items:center; gap:6px;
-            background:var(--modal-surface); border:1px solid var(--modal-border);
-            border-radius:20px; padding:4px 12px;
-            font-size:.75rem; color:var(--modal-muted);
-            margin-bottom:24px;
-        }
-        .modal-updated i { font-size:10px; color:var(--accent); }
-
-        .modal-body h3 {
-            font-size:.7rem; font-weight:800;
-            letter-spacing:.12em; text-transform:uppercase;
-            color:var(--modal-heading);
-            margin:28px 0 10px; padding-bottom:6px;
-            border-bottom:1px solid var(--modal-border);
-        }
-        .modal-body h3:first-of-type { margin-top:0; }
-
-        .modal-body p {
-            font-size:.9rem; line-height:1.75;
-            color:var(--modal-muted); margin-bottom:10px;
-        }
-
-        .modal-body ul {
-            margin:0 0 12px 18px; display:flex; flex-direction:column; gap:4px;
-        }
-        .modal-body ul li {
-            font-size:.9rem; line-height:1.7; color:var(--modal-muted);
-            position:relative;
-        }
-        .modal-body ul li::marker { color:var(--accent); }
-
-        .modal-body a { color:var(--accent); text-decoration:none; font-weight:600; }
-        .modal-body a:hover { text-decoration:underline; }
-        .modal-body strong { color:var(--modal-text); font-weight:700; }
-        .modal-body em { color:var(--modal-text); font-style:italic; }
-
-        .modal-tag {
-            display:inline-block; background:var(--modal-surface);
-            border:1px solid var(--modal-border); border-radius:6px;
-            padding:2px 8px; font-size:.75rem; font-weight:600;
-            color:var(--modal-muted); margin:0 2px 4px;
-        }
-
-        .modal-callout {
-            background:var(--modal-surface); border-left:3px solid var(--accent);
-            border-radius:0 8px 8px 0; padding:12px 16px; margin:12px 0;
-        }
-        .modal-callout p { margin:0; font-size:.85rem; }
-
-        .modal-footer {
-            padding:16px 28px;
-            border-top:1px solid var(--modal-border);
-            background:var(--modal-surface);
-            flex-shrink:0;
-            display:flex; align-items:center; justify-content:space-between;
-            gap:12px; flex-wrap:wrap;
-        }
-        .modal-footer-text { font-size:.8rem; color:var(--modal-muted); }
-        .modal-footer-text a { color:var(--accent); }
-        .modal-footer-btn {
-            background:var(--accent); color:#fff;
-            border:none; border-radius:10px; padding:9px 20px;
-            font-size:.85rem; font-weight:700; cursor:pointer;
-            transition:transform .2s, box-shadow .2s;
-        }
-        .modal-footer-btn:hover { transform:translateY(-1px); box-shadow:0 6px 20px rgba(56,189,248,.35); }
-
-        @media (max-width:600px) {
-            .modal-box { max-height:94vh; border-radius:16px; }
-            .modal-header { padding:18px 20px 14px; }
-            .modal-body { padding:18px 20px 24px; }
-            .modal-footer { padding:14px 20px; }
-        }
-    </style>
-
-    <!-- Microsoft Clarity — loaded only after consent -->
-    <script>
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window,document,"clarity","script","vhyyywg975");
-    </script>
+@media(max-width:760px){
+ .links{display:none}
+ .bar{padding-right:8px}
+ #home{padding-top:110px}
+ section{padding-top:64px}
+ .stats{grid-template-columns:repeat(2,1fr);row-gap:18px}
+ .cols{grid-template-columns:1fr}
+ .card{padding:22px}
+ .dock{display:flex;position:fixed;z-index:50;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));padding:6px;border-radius:22px;justify-content:space-between}
+ .dock a{flex:1;text-align:center;padding:11px 0;border-radius:16px;font-size:.82rem;font-weight:700;color:var(--muted)}
+ .dock a.on{background:rgba(var(--rgb),.22);color:var(--text)}
+ footer{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
+ #ck{bottom:calc(84px + env(safe-area-inset-bottom))}
+ .arrows{display:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sk{animation:none}.btn,.links a{transition:none}}
+@media(prefers-reduced-transparency:reduce){:root{--glass:var(--bg)}.glass,footer,.btn.alt{-webkit-backdrop-filter:none;backdrop-filter:none}}
+</style>
 </head>
-
 <body>
-
-<a class="skip-link" href="#main-content">Skip to main content</a>
-
-<!-- Cookie consent banner -->
-<div id="cookie-banner" role="dialog" aria-label="Cookie consent">
-    <p>We use cookies and analytics tools (Microsoft Clarity, Curator.io) to improve your experience. By clicking "Accept", you consent to their use. See our <a href="#" onclick="openModal('privacy');return false;">Privacy Policy</a> for details.</p>
-    <div class="cookie-btns">
-        <button id="cookie-decline">Decline</button>
-        <button id="cookie-accept">Accept</button>
-    </div>
-</div>
+<a class="skip" href="#main">Skip to main content</a>
 
 <header>
-    <div class="container">
-        <nav aria-label="Main navigation">
-            <div class="logo">
-                <img src="/img/logo.png" alt="Checo Media Blue" width="42" height="42">
-                <span>Checo <span style="color:var(--accent)">Media</span> Blue</span>
-            </div>
-            <div class="nav-links" id="nav-links">
-                <a href="#home">Home</a>
-                <a href="#videos">Videos</a>
-                <a href="#social">Social</a>
-                <a href="#about">About</a>
-                <a href="#contact">Contact</a>
-            </div>
-            <div class="theme-controls">
-                <div class="menu-toggle" id="menu-toggle" aria-label="Open menu" role="button" tabindex="0">
-                    <i class="fa-solid fa-bars"></i>
-                </div>
-                <button id="themeToggle" aria-label="Toggle dark mode">
-                    <i class="fa-solid fa-sun sun"></i>
-                    <i class="fa-solid fa-moon moon"></i>
-                </button>
-            </div>
-        </nav>
-    </div>
+ <div class="bar glass">
+  <a class="logo" href="#home" aria-label="Checo Media Blue home"><img src="/img/logo.png" alt="" width="36" height="36"><span>Checo <b>Media</b> Blue</span></a>
+  <nav class="links" id="links" aria-label="Main">
+   <a href="#home">Home</a><a href="#videos">Videos</a><a href="#social">Social</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+ </div>
 </header>
+<nav class="dock glass" id="dock" aria-label="Quick navigation"></nav>
 
-<main class="container" id="main-content">
+<main id="main" class="wrap">
 
-    <section id="home" class="hero">
-        <div class="hero-socials">
-            <a href="https://www.youtube.com/@imchecotech" data-app="youtube" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-            <a href="https://instagram.com/imchecotech" data-app="instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-            <a href="https://www.threads.com/@imchecotech" data-app="threads" aria-label="Threads"><i class="fa-brands fa-threads"></i></a>
-            <a href="https://www.tiktok.com/@imchecotech" data-app="tiktok" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
-            <a href="https://www.linkedin.com/in/sandro-pages-scott-007b6b253" data-app="linkedin" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-        </div>
-        <h1>HUMAN KNOWLEDGE BELONGS TO THE WORLD</h1>
-        <p><strong>Tech reviews, deep dives & media production.</strong><br>Smartphones, laptops, AI and consumer tech — clean visuals, honest opinions.</p>
-        <a class="cta" href="#videos">Watch the latest videos</a>
-    </section>
+ <section id="home">
+  <span class="pill glass">Independent UK tech and gaming creator</span>
+  <h1>HUMAN KNOWLEDGE BELONGS TO THE WORLD</h1>
+  <p class="lead"><strong>Tech reviews, deep dives &amp; media production.</strong><br>Honest, experience-led reviews from Sandro: smartphones, laptops, AI and consumer tech.</p>
+  <div class="cta">
+   <a class="btn" href="#videos">Watch the latest videos</a>
+   <a class="btn alt" href="/media-kit">Work with me</a>
+  </div>
+ </section>
 
-    <section id="videos">
-        <h2>Latest Videos</h2>
-        <div class="swiper latest-videos-swiper">
-            <button type="button" aria-label="Previous slide" class="swiper-button-prev crt-panel-prev crt-panel-arrow">
-                <svg fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 465 920" width="24" height="24">
-                    <g><path transform="scale(-1,-1) translate(-465,-850)" d="M13-20l358 370-358 372q-26 26 0 48 26 26 48 0l392-394q24-26 0-50l-392-394q-22-26-48 0-26 22 0 48z"></path></g>
-                </svg>
-            </button>
-            <div class="swiper-wrapper" id="video-container"></div>
-            <button type="button" aria-label="Next slide" class="swiper-button-next crt-panel-next crt-panel-arrow">
-                <svg fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 465 920" width="24" height="24">
-                    <g><path transform="scale(1,-1) translate(0,-850)" d="M13-20l358 370-358 372q-26 26 0 48 26 26 48 0l392-394q24-26 0-50l-392-394q-22-26-48 0-26 22 0 48z"></path></g>
-                </svg>
-            </button>
-            <div class="swiper-pagination"></div>
-        </div>
-    </section>
+ <section id="stats" aria-label="Channel stats">
+  <div class="stats glass">
+   <div><b>2,153,481</b><span>YouTube views</span></div>
+   <div><b>2,030</b><span>YouTube subscribers</span></div>
+   <div><b>249</b><span>Videos published</span></div>
+   <div><b>12,815+</b><span>Instagram followers</span></div>
+  </div>
+ </section>
 
-    <section id="stats">
-        <div class="card stats">
-            <div class="stats-item"><i class="fa-solid fa-binoculars"></i><span class="counter" data-target="1359230">0</span><p>Views</p></div>
-            <div class="stats-item"><i class="fa-solid fa-thumbs-up"></i><span class="counter" data-target="199945">0</span><p>Likes</p></div>
-            <div class="stats-item"><i class="fa-solid fa-stopwatch"></i><span class="counter" data-target="74798">0</span><p>Watch Time</p></div>
-            <div class="stats-item"><i class="fa-solid fa-users"></i><span class="counter" data-target="18738">0</span><p>Audience</p></div>
-        </div>
-    </section>
+ <section id="videos">
+  <div class="head">
+   <h2>Latest videos</h2>
+   <div class="arrows">
+    <button class="glass" type="button" id="prev" aria-label="Previous videos">‹</button>
+    <button class="glass" type="button" id="next" aria-label="Next videos">›</button>
+   </div>
+  </div>
+  <div id="track" tabindex="0" aria-label="Latest videos">
+   <div class="glass vid sk"></div><div class="glass vid sk"></div><div class="glass vid sk"></div><div class="glass vid sk"></div>
+  </div>
+ </section>
 
-    <section id="social">
-        <h2>Social Highlights</h2>
-        <div id="curator-feed-instagram-layout"></div>
-    </section>
+ <!-- Brand icons: Font Awesome Free (CC BY 4.0) https://fontawesome.com/license/free -->
+ <section id="social">
+  <h2>Follow along</h2>
+  <div class="tiles">
+   <a class="glass tile" href="https://www.youtube.com/@imchecotech" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 576 512" aria-hidden="true" fill="currentColor"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg></i><em><b>YouTube</b><span>@imchecotech</span></em></a>
+   <a class="glass tile" href="https://instagram.com/imchecotech" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></i><em><b>Instagram</b><span>@imchecotech</span></em></a>
+   <a class="glass tile" href="https://www.tiktok.com/@imchecotech" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"/></svg></i><em><b>TikTok</b><span>@imchecotech</span></em></a>
+   <a class="glass tile" href="https://www.threads.com/@imchecotech" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M331.5 235.7c2.2 .9 4.2 1.9 6.3 2.8c29.2 14.1 50.6 35.2 61.8 61.4c15.7 36.5 17.2 95.8-30.3 143.2c-36.2 36.2-80.3 52.5-142.6 53h-.3c-70.2-.5-124.1-24.1-160.4-70.2c-32.3-41-48.9-98.1-49.5-169.6V256v-.2C17 184.3 33.6 127.2 65.9 86.2C102.2 40.1 156.2 16.5 226.4 16h.3c70.3 .5 124.9 24 162.3 69.9c18.4 22.7 32 50 40.6 81.7l-40.4 10.8c-7.1-25.8-17.8-47.8-32.2-65.4c-29.2-35.8-73-54.2-130.5-54.6c-57 .5-100.1 18.8-128.2 54.4C72.1 146.1 58.5 194.3 58 256c.5 61.7 14.1 109.9 40.3 143.3c28 35.6 71.2 53.9 128.2 54.4c51.4-.4 85.4-12.6 113.7-40.9c32.3-32.2 31.7-71.8 21.4-95.9c-6.1-14.2-17.1-26-31.9-34.9c-3.7 26.9-11.8 48.3-24.7 64.8c-17.1 21.8-41.4 33.6-72.7 35.3c-23.6 1.3-46.3-4.4-63.9-16c-20.8-13.8-33-34.8-34.3-59.3c-2.5-48.3 35.7-83 95.2-86.4c21.1-1.2 40.9-.3 59.2 2.8c-2.4-14.8-7.3-26.6-14.6-35.2c-10-11.7-25.6-17.7-46.2-17.8H227c-16.6 0-39 4.6-53.3 26.3l-34.4-23.6c19.2-29.1 50.3-45.1 87.8-45.1h.8c62.6 .4 99.9 39.5 103.7 107.7l-.2 .2zm-156 68.8c1.3 25.1 28.4 36.8 54.6 35.3c25.6-1.4 54.6-11.4 59.5-73.2c-13.2-2.9-27.8-4.4-43.4-4.4c-4.8 0-9.6 .1-14.4 .4c-42.9 2.4-57.2 23.2-56.2 41.8l-.1 .1z"/></svg></i><em><b>Threads</b><span>@imchecotech</span></em></a>
+   <a class="glass tile" href="https://www.linkedin.com/in/sandro-pages-scott-007b6b253" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg></i><em><b>LinkedIn</b><span>Sandro Pages Scott</span></em></a>
+  </div>
+  <div id="curator-feed-instagram-layout"><a href="https://curator.io" target="_blank" rel="noopener" class="crt-logo crt-tag">Powered by Curator.io</a></div>
+ </section>
 
-    <section id="about">
-        <h2>About Checo Media Blue</h2>
-        <div class="card">
-            <p><strong>CheCo <span style="color:var(--accent)">Media</span> Blue</strong> is an independent, UK-based media production company founded by Sandro Pages.</p>
-            <p>Focused on high-quality video, editorial and social-first content for the technology space — from in-depth reviews and launch coverage to branded storytelling and campaign production.</p>
-            <p>The company also serves as the official production house for <em>I'm Checo Tech</em>, supporting long-form YouTube content and short-form social media with a consistent creative standard.</p>
-            <p>At its core, Checo Media Blue exists to turn complex technology into accessible, trustworthy media designed for modern digital audiences.</p>
-        </div>
-    </section>
+ <section id="about">
+  <h2>About Checo Media Blue</h2>
+  <div class="cols">
+   <div class="glass card">
+    <p><strong>Checo Media Blue</strong> is an independent, UK-based media production company founded by Sandro Pages.</p>
+    <p>It focuses on high-quality video, editorial and social-first content for the technology space, from in-depth reviews and launch coverage to branded storytelling and campaign production.</p>
+    <p>The company is also the official production house for <strong>I'm Checo Tech</strong>, supporting long-form YouTube content and short-form social media with a consistent creative standard.</p>
+    <p>It exists to turn complex technology into accessible, trustworthy media for modern digital audiences.</p>
+   </div>
+   <div class="glass card">
+    <h2 style="font-size:1.2rem">How I review</h2>
+    <ul class="how">
+     <li><strong>Real use over spec sheets</strong><span>Specs only when they change how it feels to use.</span></li>
+     <li><strong>What's good, and what isn't</strong><span>Clear about the negatives, without drama.</span></li>
+     <li><strong>Who it suits</strong><span>Every review says who should buy it and who should skip it.</span></li>
+    </ul>
+   </div>
+  </div>
+ </section>
 
-    <section id="contact">
-        <h2>Contact</h2>
-        <div class="card">
-            <p>We'd love to hear from you! Whether you have a question, want to collaborate, or just say hello — email us directly.</p>
-            <p style="margin-top:10px;">Email: <a href="mailto:mgmt@checomediablue.co.uk" style="color:var(--accent);font-weight:700;">mgmt@checomediablue.co.uk</a></p>
-            <div style="margin-top:28px;">
-                <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d156509.2986494241!2d-0.04447486101872466!3d52.198727788266936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47d85d89f32a012d%3A0x63a320e1a35e3d21!2sCambridge!5e0!3m2!1sen!2suk!4v1769983872617!5m2!1sen!2suk"
-                    width="100%" height="350"
-                    style="border:0;border-radius:12px;"
-                    allowfullscreen="" loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade"
-                    title="Checo Media Blue location – Cambridge, UK">
-                </iframe>
-            </div>
-        </div>
-    </section>
-
+ <section id="contact">
+  <div class="glass card">
+   <h2>Let's work together</h2>
+   <p>Brand partnerships, review units, launch events or just a hello. Email me directly and I'll reply personally.</p>
+   <div class="cta">
+    <a class="btn" href="mailto:mgmt@checomediablue.co.uk">mgmt@checomediablue.co.uk</a>
+    <a class="btn alt" href="/media-kit">View media kit</a>
+   </div>
+  </div>
+ </section>
 </main>
 
 <footer>
-    <img src="/img/logo.png" alt="Checo Media Blue" width="90" height="90">
-
-    <p>© <strong>CHECO MEDIA BLUE</strong> — All Rights Reserved</p>
-
-    <div class="footer-links">
-        <a href="/">Home</a>
-        <span class="sep">·</span>
-
-        <a href="/privacy-policy.html">Privacy Policy</a>
-        <span class="sep">·</span>
-
-        <a href="/terms-of-service.html">Terms of Service</a>
-        <span class="sep">·</span>
-
-        <a href="/ethics-statement.html">Ethics Statement</a>
-    </div>
-
-    <div class="footer-socials">
-        <a href="https://www.youtube.com/@imchecotech"
-           aria-label="YouTube"
-           target="_blank"
-           rel="noopener">
-            <i class="fa-brands fa-youtube"></i>
-        </a>
-
-        <a href="https://instagram.com/imchecotech"
-           aria-label="Instagram"
-           target="_blank"
-           rel="noopener">
-            <i class="fa-brands fa-instagram"></i>
-        </a>
-
-        <a href="https://www.threads.com/@imchecotech"
-           aria-label="Threads"
-           target="_blank"
-           rel="noopener">
-            <i class="fa-brands fa-threads"></i>
-        </a>
-
-        <a href="https://www.tiktok.com/@imchecotech"
-           aria-label="TikTok"
-           target="_blank"
-           rel="noopener">
-            <i class="fa-brands fa-tiktok"></i>
-        </a>
-
-        <a href="https://www.linkedin.com/company/checomediablue"
-           aria-label="LinkedIn"
-           target="_blank"
-           rel="noopener">
-            <i class="fa-brands fa-linkedin"></i>
-        </a>
-    </div>
+ <img src="/img/logo.png" alt="Checo Media Blue" width="64" height="64" loading="lazy">
+ <p>© <strong>CHECO MEDIA BLUE</strong> — All Rights Reserved</p>
+ <div class="fl">
+  <a href="/privacy-policy.html">Privacy Policy</a>
+  <a href="/terms-of-service.html">Terms of Service</a>
+  <a href="/ethics-statement.html">Ethics Statement</a>
+  <button type="button" id="ckset">Cookie settings</button>
+ </div>
+ <p>Thanks for watching, I'm CheCoTech, and I'll see you on the next one. Adios.</p>
 </footer>
 
-<button id="backToTop" aria-label="Back to top" type="button">
-    <i class="fa-solid fa-arrow-up"></i>
-</button>
-
-
-
-<script>
-    // Theme
-    const themeToggle = document.getElementById('themeToggle');
-    const html = document.documentElement;
-    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    function setTheme(theme) {
-        if (theme === 'dark' || theme === 'light') { html.setAttribute('data-theme', theme); localStorage.setItem('theme', theme); }
-        else { html.removeAttribute('data-theme'); localStorage.removeItem('theme'); }
-    }
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme) setTheme(savedTheme);
-    else if (prefersDark) setTheme('dark');
-    themeToggle.addEventListener('click', () => {
-        const current = html.getAttribute('data-theme');
-        setTheme(current === 'dark' || (current === null && prefersDark) ? 'light' : 'dark');
-    });
-    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
-        if (!localStorage.getItem('theme')) setTheme(e.matches ? 'dark' : 'light');
-    });
-
-    // Cookie consent
-    const cookieBanner = document.getElementById('cookie-banner');
-    const cookieKey = 'cmb_cookie_consent';
-    if (!localStorage.getItem(cookieKey)) {
-        setTimeout(() => cookieBanner.classList.add('show'), 800);
-    }
-    function loadCurator() {
-        ['112e43ea-27f3-4ffa-9b74-e359d51cf19e','feff6c3b-311c-46c5-8036-6eef7b176719'].forEach(id => {
-            const s = document.createElement('script'); s.src = `https://cdn.curator.io/published/${id}.js`; s.async = true; document.body.appendChild(s);
-        });
-    }
-    document.getElementById('cookie-accept').addEventListener('click', () => {
-        localStorage.setItem(cookieKey, 'accepted');
-        cookieBanner.classList.remove('show');
-        loadCurator();
-    });
-    document.getElementById('cookie-decline').addEventListener('click', () => {
-        localStorage.setItem(cookieKey, 'declined');
-        cookieBanner.classList.remove('show');
-    });
-    if (localStorage.getItem(cookieKey) === 'accepted') loadCurator();
-
-    // Section reveal
-    const sectionObserver = new IntersectionObserver(e => e.forEach(i => i.isIntersecting && i.target.classList.add('show')), { threshold: .15 });
-    document.querySelectorAll('section:not(#home), .card').forEach(s => sectionObserver.observe(s));
-
-    // Counters
-    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    document.querySelectorAll('.counter').forEach(c => {
-        const o = new IntersectionObserver(e => {
-            if (!e[0].isIntersecting) return;
-            const t = +c.dataset.target;
-            if (prefersReduced) { c.textContent = t.toLocaleString(); o.disconnect(); return; }
-            let n = 0, step = Math.ceil(t / 100);
-            (function r() { n += step; c.textContent = Math.min(n, t).toLocaleString(); n < t && requestAnimationFrame(r); })();
-            o.disconnect();
-        }, { threshold: .6 });
-        o.observe(c);
-    });
-
-    // Back to top
-    const b = document.getElementById('backToTop');
-    window.addEventListener('scroll', () => b.classList.toggle('show', window.scrollY > 400));
-    b.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
-
-    // Mobile nav
-    const menuToggle = document.getElementById('menu-toggle');
-    const navLinks = document.getElementById('nav-links');
-    menuToggle.onclick = () => navLinks.classList.toggle('show');
-    menuToggle.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') navLinks.classList.toggle('show'); });
-    navLinks.querySelectorAll('a').forEach(a => a.onclick = () => navLinks.classList.remove('show'));
-
-    // Active nav spy
-    const sections = document.querySelectorAll('section');
-    const navItems = document.querySelectorAll('.nav-links a');
-    const spy = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) navItems.forEach(i => i.classList.toggle('active', i.getAttribute('href') === `#${entry.target.id}`));
-        });
-    }, { threshold: 0.5 });
-    sections.forEach(s => spy.observe(s));
-
-    // Social deep links
-    document.querySelectorAll('[data-app]').forEach(a => {
-        a.addEventListener('click', e => {
-            const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
-            const isAndroid = /Android/i.test(navigator.userAgent);
-            if (!isIOS && !isAndroid) return;
-            e.preventDefault();
-            const web = a.href, app = a.dataset.app;
-            let deepLink = '';
-            if (app === 'youtube') deepLink = 'youtube://www.youtube.com/@imchecotech';
-            if (app === 'instagram') deepLink = 'instagram://user?username=imchecotech';
-            if (app === 'tiktok') deepLink = isIOS ? 'tiktok://user?username=imchecotech' : 'intent://www.tiktok.com/@imchecotech#Intent;scheme=https;package=com.zhiliaoapp.musically;end';
-            if (app === 'threads') deepLink = 'threads://user?username=imchecotech';
-            if (app === 'linkedin') deepLink = 'https://www.linkedin.com/company/checomediablue';
-            if (deepLink) { window.location.href = deepLink; setTimeout(() => window.location.href = web, 800); }
-        });
-    });
-
-    // Modal system
-    function openModal(id) {
-        document.getElementById('modal-' + id).classList.add('active');
-        document.body.style.overflow = 'hidden';
-    }
-    function closeModal(id) {
-        document.getElementById('modal-' + id).classList.remove('active');
-        document.body.style.overflow = '';
-    }
-    document.querySelectorAll('.modal-overlay').forEach(overlay => {
-        overlay.addEventListener('click', e => {
-            if (e.target === overlay) {
-                overlay.classList.remove('active');
-                document.body.style.overflow = '';
-            }
-        });
-    });
-    document.addEventListener('keydown', e => {
-        if (e.key === 'Escape') {
-            document.querySelectorAll('.modal-overlay.active').forEach(o => {
-                o.classList.remove('active');
-                document.body.style.overflow = '';
-            });
-        }
-    });
-
-    function enableMobileYouTubeDeepLinks() {
-        const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent);
-        const isAndroid = /Android/i.test(navigator.userAgent);
-        if (!isIOS && !isAndroid) return;
-        document.querySelectorAll('.latest-videos-swiper .swiper-slide a').forEach(link => {
-            link.addEventListener('click', e => {
-                e.preventDefault();
-                const videoIdMatch = link.href.match(/v=([^&]+)/);
-                if (!videoIdMatch) { window.location.href = link.href; return; }
-                const videoId = videoIdMatch[1];
-                const deepLink = isIOS ? `youtube://www.youtube.com/watch?v=${videoId}` : `vnd.youtube:${videoId}`;
-                window.location.href = deepLink;
-                setTimeout(() => window.location.href = link.href, 800);
-            });
-        });
-    }
-</script>
+<div id="ck" class="glass" role="dialog" aria-label="Cookie consent">
+ <p>We use analytics and social-feed cookies (Microsoft Clarity, Curator.io) to improve your experience. Nothing loads until you accept. See our <a href="/privacy-policy.html">Privacy Policy</a>.</p>
+ <div style="display:flex;gap:10px">
+  <button class="btn alt" id="no" type="button">Decline</button>
+  <button class="btn" id="yes" type="button">Accept</button>
+ </div>
+</div>
 
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Checo Media Blue",
-  "url": "https://checomediablue.co.uk",
-  "logo": "https://checomediablue.co.uk/img/logo.png",
-  "sameAs": [
-    "https://www.youtube.com/@imchecotech",
-    "https://www.instagram.com/imchecotech",
-    "https://www.threads.com/@imchecotech",
-    "https://www.tiktok.com/@imchecotech",
-    "https://www.linkedin.com/in/sandro-pages-007b6b253/"
-  ]
-}
+{"@context":"https://schema.org","@type":"Organization","name":"Checo Media Blue","url":"https://checomediablue.co.uk","logo":"https://checomediablue.co.uk/img/logo.png","founder":{"@type":"Person","name":"Sandro Pages"},"sameAs":["https://www.youtube.com/@imchecotech","https://www.instagram.com/imchecotech","https://www.threads.com/@imchecotech","https://www.tiktok.com/@imchecotech","https://www.linkedin.com/company/checomediablue","https://www.linkedin.com/in/sandro-pages-scott-007b6b253"]}
 </script>
-
-<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
 
 <script>
-const API_KEY = "AIzaSyAn_SpxrzLDKJZGBFxjRCvfmSjLv8gJqcU";
-const CHANNEL_ID = "UCDKKAnNFwIjGhNDvCTycanw";
-const MAX_RESULTS = 15;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 
-async function fetchLatestVideos() {
-    try {
-        const url = `https://www.googleapis.com/youtube/v3/search?key=${API_KEY}&channelId=${CHANNEL_ID}&part=snippet,id&order=date&maxResults=${MAX_RESULTS}`;
-        const res = await fetch(url);
-        const data = await res.json();
-        const container = document.getElementById("video-container");
-        container.innerHTML = "";
-        let count = 0;
-        for (let item of data.items) {
-            if (item.id.kind === "youtube#video" && count < 15) {
-                const videoId = item.id.videoId;
-                const title = item.snippet.title;
-                const thumbnailUrl = `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`;
-                const slide = document.createElement("div");
-                slide.classList.add("swiper-slide");
-                slide.innerHTML = `
-                    <a href="https://www.youtube.com/watch?v=${videoId}" target="_blank" rel="noopener">
-                        <img src="${thumbnailUrl}" alt="${title}">
-                    </a>
-                    <div class="video-title">${title}</div>
-                `;
-                container.appendChild(slide);
-                count++;
-            }
-        }
-        new Swiper(".latest-videos-swiper", {
-            loop: true,
-            navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
-            pagination: { el: ".swiper-pagination", clickable: true },
-            slidesPerView: 1, spaceBetween: 20,
-            breakpoints: { 600: { slidesPerView: 2 }, 900: { slidesPerView: 3 } }
-        });
-        enableMobileYouTubeDeepLinks();
-    } catch (err) {
-        console.error("Error fetching YouTube videos:", err);
-    }
+/* mobile dock = copy of main links */
+$('#dock').innerHTML=$('#links').innerHTML;
+
+/* active section */
+const navA=$$('.links a,.dock a');
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)navA.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+$$('section[id]').forEach(s=>spy.observe(s));
+
+/* stats count up once when scrolled into view (final numbers stay in the HTML for no-JS and reduced motion) */
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;io.unobserve(e.target);
+  const el=e.target,full=el.dataset.full,n=parseInt(full.replace(/\D/g,''),10),plus=full.endsWith('+'),t0=performance.now(),D=1200;
+  (function f(t){const k=Math.min((t-t0)/D,1),v=Math.round(n*(1-Math.pow(1-k,3)));el.textContent=v.toLocaleString('en-GB')+(k===1&&plus?'+':'');if(k<1)requestAnimationFrame(f)})(t0);
+ }),{threshold:.6});
+ $$('.stats b').forEach(b=>{b.dataset.full=b.textContent;b.textContent='0';io.observe(b)});
 }
 
-fetchLatestVideos();
-</script>
+/* consent: nothing tracking-related loads before Accept */
+const K='cmb_cookie_consent',ck=$('#ck');
+function track(){
+ if(window.__t)return;window.__t=1;
+ (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","vhyyywg975");
+ const cs=document.createElement('script');cs.src='https://cdn.curator.io/published/feff6c3b-311c-46c5-8036-6eef7b176719.js';cs.async=true;cs.charset='UTF-8';document.body.appendChild(cs);
+}
+let c=null;try{c=localStorage.getItem(K)}catch(e){}
+if(c==='accepted')track();else if(!c)setTimeout(()=>ck.classList.add('show'),1200);
+$('#yes').onclick=()=>{try{localStorage.setItem(K,'accepted')}catch(e){}ck.classList.remove('show');track()};
+$('#no').onclick=()=>{try{localStorage.setItem(K,'declined')}catch(e){}ck.classList.remove('show');if(window.__t)location.reload()};
+$('#ckset').onclick=()=>ck.classList.add('show');
+if(location.hash==='#cookies')ck.classList.add('show');
 
+/* latest videos: uploads playlist (1 quota unit vs 100 for search), cached for the session */
+const KEY="AIzaSyAn_SpxrzLDKJZGBFxjRCvfmSjLv8gJqcU",UPLOADS="UUDKKAnNFwIjGhNDvCTycanw",tr=$('#track');
+function card(v){
+ const a=document.createElement('a');a.className='glass vid';a.href='https://www.youtube.com/watch?v='+v.id;a.target='_blank';a.rel='noopener';
+ const i=new Image();i.src='https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg';i.width=480;i.height=360;i.alt='';i.loading='lazy';i.decoding='async';
+ const s=document.createElement('span');s.textContent=v.t;
+ a.append(i,s);return a;
+}
+(async()=>{
+ try{
+  let d=null;try{d=JSON.parse(sessionStorage.getItem('cmb_v'))}catch(e){}
+  if(!d){
+   const r=await fetch('https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=15&playlistId='+UPLOADS+'&key='+KEY);
+   if(!r.ok)throw 0;
+   d=(await r.json()).items.map(x=>({id:x.snippet.resourceId.videoId,t:x.snippet.title})).filter(v=>v.t!=='Private video'&&v.t!=='Deleted video');
+   try{sessionStorage.setItem('cmb_v',JSON.stringify(d))}catch(e){}
+  }
+  if(!d.length)throw 0;
+  tr.replaceChildren(...d.map(card));
+ }catch(e){
+  const a=document.createElement('a');a.className='btn';a.href='https://www.youtube.com/@imchecotech';a.target='_blank';a.rel='noopener';a.textContent='Watch on YouTube';
+  tr.replaceChildren(a);
+ }
+})();
+$('#prev').onclick=()=>tr.scrollBy({left:-tr.clientWidth*.8,behavior:'smooth'});
+$('#next').onclick=()=>tr.scrollBy({left:tr.clientWidth*.8,behavior:'smooth'});
+</script>
 </body>
 </html>
