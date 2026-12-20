@@ -173,9 +173,9 @@ footer p{color:var(--muted);font-size:.92rem}
  <section id="stats" aria-label="Channel stats">
   <div class="stats glass">
    <div><b>2,153,481</b><span>YouTube views</span></div>
-   <div><b>2,030</b><span>YouTube subscribers</span></div>
+   <div><b>2,037</b><span>YouTube subscribers</span></div>
    <div><b>249</b><span>Videos published</span></div>
-   <div><b>12,815+</b><span>Instagram followers</span></div>
+   <div><b>12.1K</b><span>Instagram followers</span></div>
   </div>
  </section>
 
@@ -279,7 +279,7 @@ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
   const el=e.target,full=el.dataset.full,n=parseInt(full.replace(/\D/g,''),10),plus=full.endsWith('+'),t0=performance.now(),D=1200;
   (function f(t){const k=Math.min((t-t0)/D,1),v=Math.round(n*(1-Math.pow(1-k,3)));el.textContent=v.toLocaleString('en-GB')+(k===1&&plus?'+':'');if(k<1)requestAnimationFrame(f)})(t0);
  }),{threshold:.6});
- $$('.stats b').forEach(b=>{b.dataset.full=b.textContent;b.textContent='0';io.observe(b)});
+ $$('.stats b').filter(b=>/^[\d,]+\+?$/.test(b.textContent.trim())).forEach(b=>{b.dataset.full=b.textContent;b.textContent='0';io.observe(b)});
 }
 
 /* consent: nothing tracking-related loads before Accept */
