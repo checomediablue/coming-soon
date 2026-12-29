@@ -3,285 +3,161 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Checo Media Blue – Tech Content & Media Production</title>
+<title>Checo Media Blue – Tech Content &amp; Media Production</title>
 <meta name="description" content="Real tech reviews. No fluff. Honest testing, clean visuals and media production by Checo Media Blue.">
-<meta name="theme-color" content="#0f172a">
-
-<link rel="preload" href="/img/logo.png" as="image">
-<link rel="icon" type="image/png" href="/img/favicon-96x96.png" sizes="96x96">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://checomediablue.co.uk/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Checo Media Blue">
+<meta property="og:title" content="Checo Media Blue – Tech Content &amp; Media Production">
+<meta property="og:description" content="Real tech reviews. No fluff. Honest testing, clean visuals and media production by Checo Media Blue.">
+<meta property="og:url" content="https://checomediablue.co.uk/">
+<meta property="og:image" content="https://checomediablue.co.uk/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+<link rel="icon" type="image/png" href="/img/favicon-96x96.png" sizes="96x96">
 <link rel="shortcut icon" href="/img/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
-<meta name="apple-mobile-web-app-title" content="checomediablue">
+<meta name="apple-mobile-web-app-title" content="Checo Media Blue">
 <link rel="manifest" href="/img/site.webmanifest">
-<link rel="canonical" href="https://checomediablue.co.uk/">
-
-<meta property="og:type" content="website">
-<meta property="og:title" content="Checo Media Blue – Tech Content & Media Production">
-<meta property="og:description" content="Real tech reviews. No fluff. Honest testing, clean visuals and media production by Checo Media Blue.">
-<meta property="og:url" content="https://checomediablue.co.uk">
-<meta property="og:image" content="https://checomediablue.co.uk/img/logo.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Checo Media Blue – Tech Content & Media Production">
-<meta name="twitter:description" content="Tech reviews, deep dives & media production – smartphones, laptops, AI and consumer tech.">
-<meta name="twitter:image" content="https://checomediablue.co.uk/img/logo.png">
-
-<style>
-:root{color-scheme:dark;--bg:#0f172a;--text:#f8fafc;--muted:#cbd5e1;--accent:#38bdf8;--btn:#38bdf8;--on:#0f172a;--rgb:56,189,248;--glass:rgba(30,41,59,.5);--edge:rgba(255,255,255,.12);--shadow:0 10px 30px rgba(0,0,0,.35)}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom)}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(700px 480px at 12% 6%,rgba(var(--rgb),.32),transparent 70%),radial-gradient(640px 520px at 92% 38%,rgba(37,99,235,.22),transparent 70%),radial-gradient(620px 500px at 25% 96%,rgba(var(--rgb),.22),transparent 70%)}
-a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit;cursor:pointer}
-:focus-visible{outline:2px solid var(--btn);outline-offset:3px;border-radius:8px}
-.wrap{max-width:1120px;margin:auto;padding:0 20px}
-.glass{background:var(--glass);border:1px solid var(--edge);box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.18);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%)}
-.card{border-radius:24px;padding:28px}
-.skip{position:absolute;left:16px;top:-80px;background:var(--btn);color:var(--on);padding:10px 16px;border-radius:10px;font-weight:700;z-index:99}
-.skip:focus{top:12px}
-
-/* header */
-header{position:fixed;top:12px;left:12px;right:12px;z-index:50}
-.bar{max-width:1096px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 10px 8px 14px;border-radius:999px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.01em}
-.logo img{width:36px;height:36px;border-radius:10px}
-.logo b{color:var(--accent)}
-.links{display:flex;gap:4px}
-.links a{padding:8px 14px;border-radius:999px;color:var(--muted);font-weight:600;font-size:.95rem;transition:background .2s,color .2s}
-.links a:hover{color:var(--text)}
-.links a.on{background:rgba(var(--rgb),.2);color:var(--text)}
-.dock{display:none}
-
-/* sections */
-section{padding:84px 0 0;scroll-margin-top:20px}
-h2{font-size:1.7rem;letter-spacing:-.01em;margin-bottom:18px}
-#home{padding-top:130px;text-align:center}
-.pill{display:inline-block;padding:6px 16px;border-radius:999px;font-size:.9rem;font-weight:600;color:var(--muted);margin-bottom:22px}
-h1{font-size:clamp(2.1rem,6.4vw,4rem);line-height:1.08;letter-spacing:-.025em;font-weight:800;max-width:15em;margin:0 auto 18px;text-wrap:balance}
-.lead{max-width:34em;margin:0 auto;color:var(--muted);font-size:1.08rem}
-.lead strong{color:var(--text)}
-.cta{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:30px}
-.btn{display:inline-block;padding:14px 26px;border-radius:16px;font-weight:800;background:var(--btn);color:var(--on);border:1px solid transparent;transition:transform .15s,box-shadow .2s}
-.btn:hover{transform:translateY(-1px);box-shadow:0 10px 26px rgba(var(--rgb),.4)}
-.btn.alt{background:var(--glass);color:var(--text);border-color:var(--edge);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
-
-/* stats */
-#stats{padding-top:56px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;border-radius:24px;padding:22px}
-.stats div{text-align:center}
-.stats b{display:block;font-size:clamp(1.4rem,3.6vw,2.2rem);font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.stats span{color:var(--muted);font-weight:600;font-size:.9rem}
-
-/* videos */
-#curator-feed-default-feed-layout{margin-top:6px}
-.novid{text-align:center}
-.novid .cta{margin-top:18px}
-.cc .novid{display:none}
-
-/* social */
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
-.tile{display:flex;align-items:center;gap:14px;border-radius:20px;padding:16px 18px;transition:border-color .2s}
-.ic{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:rgba(var(--rgb),.18);color:var(--btn)}
-.ic svg{width:22px;height:22px}
-.tile em{font-style:normal;min-width:0}
-.tile:hover .ic{background:var(--btn);color:var(--on)}
-.tile:hover{border-color:var(--accent)}
-.tile b{display:block;font-size:1.05rem;line-height:1.3}
-.tile span{display:block;color:var(--muted);font-size:.9rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-#curator-feed-instagram-layout{margin-top:20px}
-
-/* about + contact */
-.cols{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}
-.card p+p{margin-top:14px}
-.card p{color:var(--muted)}
-.card p strong,.card li strong{color:var(--text)}
-.how{list-style:none;display:grid;gap:16px}
-.how span{display:block;color:var(--muted);font-size:.95rem}
-.how+p{margin-top:0}
-#contact .card{text-align:center;max-width:720px;margin:auto}
-#contact .cta{margin-top:22px}
-
-/* footer */
-footer{margin-top:90px;padding:40px 20px calc(48px + env(safe-area-inset-bottom));text-align:center;border-top:1px solid var(--edge);background:var(--glass);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
-footer img{width:64px;height:64px;border-radius:16px;margin-bottom:10px}
-footer p{color:var(--muted);font-size:.92rem}
-.fl{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin:14px 0}
-.fl a,.fl button{background:none;border:0;color:var(--muted);font-size:.92rem}
-.fl a:hover,.fl button:hover{color:var(--btn)}
-
-/* cookies */
-#ck{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;max-width:760px;margin:auto;border-radius:20px;padding:16px 18px;display:none;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-#ck.show{display:flex}
-#ck p{flex:1 1 320px;font-size:.88rem;color:var(--muted)}
-#ck a{color:var(--btn);font-weight:600}
-#ck .btn{padding:10px 20px;border-radius:12px;font-size:.9rem}
-
-@media(max-width:760px){
- .links{display:none}
- .bar{padding-right:8px}
- #home{padding-top:110px}
- section{padding-top:64px}
- .stats{grid-template-columns:repeat(2,1fr);row-gap:18px}
- .cols{grid-template-columns:1fr}
- .card{padding:22px}
- .dock{display:flex;position:fixed;z-index:50;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));padding:6px;border-radius:22px;justify-content:space-between}
- .dock a{flex:1;text-align:center;padding:11px 0;border-radius:16px;font-size:.82rem;font-weight:700;color:var(--muted)}
- .dock a.on{background:rgba(var(--rgb),.22);color:var(--text)}
- footer{padding-bottom:calc(110px + env(safe-area-inset-bottom))}
- #ck{bottom:calc(84px + env(safe-area-inset-bottom))}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.links a{transition:none}}
-@media(prefers-reduced-transparency:reduce){:root{--glass:var(--bg)}.glass,footer,.btn.alt{-webkit-backdrop-filter:none;backdrop-filter:none}}
-</style>
+<link rel="preload" href="/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
+<svg class="defs" aria-hidden="true"><defs>
+<linearGradient id="f1" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8dfff4"/><stop offset="1" stop-color="#19ebe0"/></linearGradient>
+<linearGradient id="f2" x1="1" y1="0" x2="0" y2="1"><stop stop-color="#3ff5e6"/><stop offset="1" stop-color="#12c4e8"/></linearGradient>
+<linearGradient id="f3" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1bb6ec"/><stop offset="1" stop-color="#0a78e6"/></linearGradient>
+<linearGradient id="f4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a62d2"/><stop offset="1" stop-color="#0b4fc4"/></linearGradient>
+<linearGradient id="f5" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#1583f5"/><stop offset="1" stop-color="#3fc0ff"/></linearGradient>
+</defs></svg>
+<header class="head"><div class="wrap">
+ <a class="logo" href="/" aria-label="Checo Media Blue home"><img src="/img/favicon.svg" alt="" width="32" height="32">Checo Media Blue</a>
+ <nav class="nav" aria-label="Main"><a href="#videos">Videos</a><a href="#about">About</a><a href="#social">Social</a><a href="/media-kit">Media kit</a><a href="#contact">Contact</a></nav>
+</div></header>
+<nav class="dock" aria-label="Quick navigation"><a href="#videos">Videos</a><a href="#about">About</a><a href="#social">Social</a><a href="/media-kit">Media kit</a><a href="#contact">Contact</a></nav>
+<main id="main">
 
-<header>
- <div class="bar glass">
-  <a class="logo" href="#home" aria-label="Checo Media Blue home"><img src="/img/logo.png" alt="" width="36" height="36"><span>Checo <b>Media</b> Blue</span></a>
-  <nav class="links" id="links" aria-label="Main">
-   <a href="#home">Home</a><a href="#videos">Videos</a><a href="#social">Social</a><a href="#about">About</a><a href="#contact">Contact</a>
-  </nav>
+<section class="stage" id="home" data-p="pin">
+ <div class="pin">
+  <div class="intro">
+   <svg class="c asm" viewBox="-118 -122 236 244" aria-hidden="true"><path fill="url(#f1)" d="M0-118 83.100-70 68.400-44.500 0-84z" style="--x:90;--y:-70;--r:50;--i:0"/><path fill="url(#f2)" d="M0-118-102.200-59-72.700-42 0-84z" style="--x:-60;--y:-110;--r:-60;--i:1"/><path fill="url(#f3)" d="M-102.200-59V59L-72.700 42V-42z" style="--x:-130;--y:10;--r:35;--i:2"/><path fill="url(#f4)" d="M-102.200 59 0 118V84L-72.700 42z" style="--x:-70;--y:110;--r:-45;--i:3"/><path fill="url(#f5)" d="M0 118 83.100 70 68.400 44.500 0 84z" style="--x:95;--y:85;--r:60;--i:4"/></svg>
+   <div class="copy"><div class="scroll">
+    <h1>Human knowledge belongs to the world</h1>
+    <p class="lead">Tech reviews, deep dives &amp; media production. Honest, experience-led reviews from Sandro: smartphones, laptops, AI and consumer tech.</p>
+    <div class="btns"><a class="btn" href="#videos">Watch the latest videos</a><a class="btn alt" href="/media-kit">Work with me</a></div>
+   </div></div>
+  </div>
+  <div class="show">
+   <div class="screen" data-yt="oA9SBZQnA-Q" data-title="Dell XPS 13 review by I'm Checo Tech">
+    <button class="poster" type="button"><svg viewBox="0 0 87 100" aria-hidden="true"><path d="M0 0 87 50 0 100z"/></svg><span>Play the Dell XPS 13 review</span></button>
+   </div>
+   <div class="cap">
+    <p>Dell XPS 13: small, light, surprisingly capable<small>Plays from YouTube, muted</small></p>
+    <div><button class="btn alt" id="v-pause" type="button">Pause</button><button class="btn alt" id="v-sound" type="button">Sound on</button><a class="btn alt" href="https://www.youtube.com/watch?v=oA9SBZQnA-Q" target="_blank" rel="noopener">Watch on YouTube</a></div>
+   </div>
+  </div>
  </div>
-</header>
-<nav class="dock glass" id="dock" aria-label="Quick navigation"></nav>
+</section>
 
-<main id="main" class="wrap">
+<section class="sec" id="stats" aria-label="Channel stats">
+ <div class="wrap"><div class="stats" data-rv="each">
+  <div><b id="yt-views" data-count="2166698">2,166,698</b><span>YouTube views</span></div>
+  <div><b id="yt-subs" data-count="2040">2,040</b><span>YouTube subscribers</span></div>
+  <div><b id="yt-videos" data-count="250">250</b><span>Videos published</span></div>
+  <div><b>12.1K</b><span>Instagram followers</span></div>
+ </div></div>
+</section>
 
- <section id="home">
-  <span class="pill glass">Independent UK tech and gaming creator</span>
-  <h1>HUMAN KNOWLEDGE BELONGS TO THE WORLD</h1>
-  <p class="lead"><strong>Tech reviews, deep dives &amp; media production.</strong><br>Honest, experience-led reviews from Sandro: smartphones, laptops, AI and consumer tech.</p>
-  <div class="cta">
-   <a class="btn" href="#videos">Watch the latest videos</a>
-   <a class="btn alt" href="/media-kit">Work with me</a>
+<section class="sec" id="videos">
+ <div class="wrap"><h2 data-rv>Latest videos</h2></div>
+ <div class="rail" data-rv="each" tabindex="0" role="group" aria-label="Latest videos">
+  <a href="https://www.youtube.com/watch?v=IUBfraS4GCY" target="_blank" rel="noopener"><b>ProtoArc EM11 Pro: the most unique shape I’ve used</b><span>15 Dec 2026<svg viewBox="0 0 87 100" aria-hidden="true"><path d="M0 0 87 50 0 100z"/></svg></span></a>
+  <a href="https://www.youtube.com/watch?v=9hHcQ4WDTJc" target="_blank" rel="noopener"><b>Everything went wrong on my trip to DreamHack Stockholm</b><span>1 Dec 2026<svg viewBox="0 0 87 100" aria-hidden="true"><path d="M0 0 87 50 0 100z"/></svg></span></a>
+  <a href="https://www.youtube.com/watch?v=a4j4zOupie0" target="_blank" rel="noopener"><b>HONOR Magic V6 review: how is this even possible?</b><span>24 Nov 2026<svg viewBox="0 0 87 100" aria-hidden="true"><path d="M0 0 87 50 0 100z"/></svg></span></a>
+  <a href="https://www.youtube.com/watch?v=oA9SBZQnA-Q" target="_blank" rel="noopener"><b>Dell XPS 13: small, light, surprisingly capable</b><span>19 Nov 2026<svg viewBox="0 0 87 100" aria-hidden="true"><path d="M0 0 87 50 0 100z"/></svg></span></a>
+  <a href="https://www.youtube.com/watch?v=ECm9i5tSXeI" target="_blank" rel="noopener"><b>AOC Q27G4SDR review: is this 360Hz OLED worth £500?</b><span>18 Nov 2026<svg viewBox="0 0 87 100" aria-hidden="true"><path d="M0 0 87 50 0 100z"/></svg></span></a>
+  <a href="https://www.youtube.com/watch?v=kjk_gzyjWJ8" target="_blank" rel="noopener"><b>HP OmniBook 5 vs OmniBook 7: which should you buy?</b><span>14 Oct 2026<svg viewBox="0 0 87 100" aria-hidden="true"><path d="M0 0 87 50 0 100z"/></svg></span></a>
+  <a href="https://www.youtube.com/watch?v=tIfzagR6OGE" target="_blank" rel="noopener"><b>Nothing Headphone 1 Pro: worst case scenario</b><span>30 Sep 2026<svg viewBox="0 0 87 100" aria-hidden="true"><path d="M0 0 87 50 0 100z"/></svg></span></a>
+ </div>
+ <div class="wrap">
+  <div class="only-cc"><div class="feed" id="curator-feed-default-feed-layout"><a href="https://curator.io" target="_blank" rel="noopener" class="crt-logo crt-tag" hidden>Powered by Curator.io</a></div></div>
+  <p class="gate">Accept cookies to see the live feed here. <button class="link" type="button" data-cookies>Cookie settings</button></p>
+ </div>
+</section>
+
+<section class="sec" id="review">
+ <div class="wrap">
+  <h2 data-rv>How I review</h2>
+  <ul class="rules">
+   <li><b class="lit" data-p="view">Real use over spec sheets</b><span>Specs only when they change how it feels to use.</span></li>
+   <li><b class="lit" data-p="view">What's good, and what isn't</b><span>Clear about the negatives, without drama.</span></li>
+   <li><b class="lit" data-p="view">Who it suits</b><span>Every review says who should buy it and who should skip it.</span></li>
+  </ul>
+ </div>
+</section>
+
+<section class="sec about" id="about">
+ <div class="wrap">
+  <h2 data-rv>About Checo Media Blue</h2>
+  <p class="first lit" data-p="view"><strong>Checo Media Blue</strong> is an independent, UK-based media production company founded by Sandro Pages Scott.</p>
+  <div class="rest" data-rv="each">
+   <p>It focuses on high-quality video, editorial and social-first content for the technology space, from in-depth reviews and launch coverage to branded storytelling and campaign production.</p>
+   <p>The company is also the official production house for <strong>I'm Checo Tech</strong>, supporting long-form YouTube content and short-form social media with a consistent creative standard.</p>
+   <p>It exists to turn complex technology into accessible, trustworthy media for modern digital audiences.</p>
   </div>
- </section>
+ </div>
+</section>
 
- <section id="stats" aria-label="Channel stats">
-  <div class="stats glass">
-   <div><b>2,153,481</b><span>YouTube views</span></div>
-   <div><b>2,037</b><span>YouTube subscribers</span></div>
-   <div><b>249</b><span>Videos published</span></div>
-   <div><b>12.1K</b><span>Instagram followers</span></div>
+<section class="sec" id="social">
+ <div class="wrap">
+  <h2 data-rv>Follow along</h2>
+  <!-- Brand icons: Font Awesome Free (CC BY 4.0) https://fontawesome.com/license/free -->
+  <div class="social">
+   <div data-rv><a href="https://www.youtube.com/@imchecotech" target="_blank" rel="noopener"><svg viewBox="0 0 576 512" aria-hidden="true" fill="currentColor"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg><b>YouTube</b><span>@imchecotech</span></a></div>
+   <div data-rv><a href="https://instagram.com/imchecotech" target="_blank" rel="noopener"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg><b>Instagram</b><span>@imchecotech</span></a></div>
+   <div data-rv><a href="https://www.tiktok.com/@imchecotech" target="_blank" rel="noopener"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"/></svg><b>TikTok</b><span>@imchecotech</span></a></div>
+   <div data-rv><a href="https://www.threads.com/@imchecotech" target="_blank" rel="noopener"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M331.5 235.7c2.2 .9 4.2 1.9 6.3 2.8c29.2 14.1 50.6 35.2 61.8 61.4c15.7 36.5 17.2 95.8-30.3 143.2c-36.2 36.2-80.3 52.5-142.6 53h-.3c-70.2-.5-124.1-24.1-160.4-70.2c-32.3-41-48.9-98.1-49.5-169.6V256v-.2C17 184.3 33.6 127.2 65.9 86.2C102.2 40.1 156.2 16.5 226.4 16h.3c70.3 .5 124.9 24 162.3 69.9c18.4 22.7 32 50 40.6 81.7l-40.4 10.8c-7.1-25.8-17.8-47.8-32.2-65.4c-29.2-35.8-73-54.2-130.5-54.6c-57 .5-100.1 18.8-128.2 54.4C72.1 146.1 58.5 194.3 58 256c.5 61.7 14.1 109.9 40.3 143.3c28 35.6 71.2 53.9 128.2 54.4c51.4-.4 85.4-12.6 113.7-40.9c32.3-32.2 31.7-71.8 21.4-95.9c-6.1-14.2-17.1-26-31.9-34.9c-3.7 26.9-11.8 48.3-24.7 64.8c-17.1 21.8-41.4 33.6-72.7 35.3c-23.6 1.3-46.3-4.4-63.9-16c-20.8-13.8-33-34.8-34.3-59.3c-2.5-48.3 35.7-83 95.2-86.4c21.1-1.2 40.9-.3 59.2 2.8c-2.4-14.8-7.3-26.6-14.6-35.2c-10-11.7-25.6-17.7-46.2-17.8H227c-16.6 0-39 4.6-53.3 26.3l-34.4-23.6c19.2-29.1 50.3-45.1 87.8-45.1h.8c62.6 .4 99.9 39.5 103.7 107.7l-.2 .2zm-156 68.8c1.3 25.1 28.4 36.8 54.6 35.3c25.6-1.4 54.6-11.4 59.5-73.2c-13.2-2.9-27.8-4.4-43.4-4.4c-4.8 0-9.6 .1-14.4 .4c-42.9 2.4-57.2 23.2-56.2 41.8l-.1 .1z"/></svg><b>Threads</b><span>@imchecotech</span></a></div>
+   <div data-rv><a href="https://www.linkedin.com/in/sandro-pages-scott-007b6b253" target="_blank" rel="noopener"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg><b>LinkedIn</b><span>Sandro Pages Scott</span></a></div>
   </div>
- </section>
+  <div class="only-cc"><div class="feed" id="curator-feed-instagram-layout"><a href="https://curator.io" target="_blank" rel="noopener" class="crt-logo crt-tag" hidden>Powered by Curator.io</a></div></div>
+ </div>
+</section>
 
- <section id="videos">
-  <h2>Latest videos</h2>
-  <div id="curator-feed-default-feed-layout"><a href="https://curator.io" target="_blank" rel="noopener" class="crt-logo crt-tag">Powered by Curator.io</a></div>
-  <div class="glass card novid">
-   <p>Accept cookies to see my latest videos here, or watch them straight on YouTube.</p>
-   <div class="cta"><a class="btn" href="https://www.youtube.com/@imchecotech" target="_blank" rel="noopener">Watch on YouTube</a></div>
-  </div>
- </section>
-
- <!-- Brand icons: Font Awesome Free (CC BY 4.0) https://fontawesome.com/license/free -->
- <section id="social">
-  <h2>Follow along</h2>
-  <div class="tiles">
-   <a class="glass tile" href="https://www.youtube.com/@imchecotech" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 576 512" aria-hidden="true" fill="currentColor"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg></i><em><b>YouTube</b><span>@imchecotech</span></em></a>
-   <a class="glass tile" href="https://instagram.com/imchecotech" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></i><em><b>Instagram</b><span>@imchecotech</span></em></a>
-   <a class="glass tile" href="https://www.tiktok.com/@imchecotech" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"/></svg></i><em><b>TikTok</b><span>@imchecotech</span></em></a>
-   <a class="glass tile" href="https://www.threads.com/@imchecotech" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M331.5 235.7c2.2 .9 4.2 1.9 6.3 2.8c29.2 14.1 50.6 35.2 61.8 61.4c15.7 36.5 17.2 95.8-30.3 143.2c-36.2 36.2-80.3 52.5-142.6 53h-.3c-70.2-.5-124.1-24.1-160.4-70.2c-32.3-41-48.9-98.1-49.5-169.6V256v-.2C17 184.3 33.6 127.2 65.9 86.2C102.2 40.1 156.2 16.5 226.4 16h.3c70.3 .5 124.9 24 162.3 69.9c18.4 22.7 32 50 40.6 81.7l-40.4 10.8c-7.1-25.8-17.8-47.8-32.2-65.4c-29.2-35.8-73-54.2-130.5-54.6c-57 .5-100.1 18.8-128.2 54.4C72.1 146.1 58.5 194.3 58 256c.5 61.7 14.1 109.9 40.3 143.3c28 35.6 71.2 53.9 128.2 54.4c51.4-.4 85.4-12.6 113.7-40.9c32.3-32.2 31.7-71.8 21.4-95.9c-6.1-14.2-17.1-26-31.9-34.9c-3.7 26.9-11.8 48.3-24.7 64.8c-17.1 21.8-41.4 33.6-72.7 35.3c-23.6 1.3-46.3-4.4-63.9-16c-20.8-13.8-33-34.8-34.3-59.3c-2.5-48.3 35.7-83 95.2-86.4c21.1-1.2 40.9-.3 59.2 2.8c-2.4-14.8-7.3-26.6-14.6-35.2c-10-11.7-25.6-17.7-46.2-17.8H227c-16.6 0-39 4.6-53.3 26.3l-34.4-23.6c19.2-29.1 50.3-45.1 87.8-45.1h.8c62.6 .4 99.9 39.5 103.7 107.7l-.2 .2zm-156 68.8c1.3 25.1 28.4 36.8 54.6 35.3c25.6-1.4 54.6-11.4 59.5-73.2c-13.2-2.9-27.8-4.4-43.4-4.4c-4.8 0-9.6 .1-14.4 .4c-42.9 2.4-57.2 23.2-56.2 41.8l-.1 .1z"/></svg></i><em><b>Threads</b><span>@imchecotech</span></em></a>
-   <a class="glass tile" href="https://www.linkedin.com/in/sandro-pages-scott-007b6b253" target="_blank" rel="noopener"><i class="ic"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg></i><em><b>LinkedIn</b><span>Sandro Pages Scott</span></em></a>
-  </div>
-  <div id="curator-feed-instagram-layout"><a href="https://curator.io" target="_blank" rel="noopener" class="crt-logo crt-tag">Powered by Curator.io</a></div>
- </section>
-
- <section id="about">
-  <h2>About Checo Media Blue</h2>
-  <div class="cols">
-   <div class="glass card">
-    <p><strong>Checo Media Blue</strong> is an independent, UK-based media production company founded by Sandro Pages.</p>
-    <p>It focuses on high-quality video, editorial and social-first content for the technology space, from in-depth reviews and launch coverage to branded storytelling and campaign production.</p>
-    <p>The company is also the official production house for <strong>I'm Checo Tech</strong>, supporting long-form YouTube content and short-form social media with a consistent creative standard.</p>
-    <p>It exists to turn complex technology into accessible, trustworthy media for modern digital audiences.</p>
-   </div>
-   <div class="glass card">
-    <h2 style="font-size:1.2rem">How I review</h2>
-    <ul class="how">
-     <li><strong>Real use over spec sheets</strong><span>Specs only when they change how it feels to use.</span></li>
-     <li><strong>What's good, and what isn't</strong><span>Clear about the negatives, without drama.</span></li>
-     <li><strong>Who it suits</strong><span>Every review says who should buy it and who should skip it.</span></li>
-    </ul>
-   </div>
-  </div>
- </section>
-
- <section id="contact">
-  <div class="glass card">
-   <h2>Let's work together</h2>
-   <p>Brand partnerships, review units, launch events or just a hello. Email me directly and I'll reply personally.</p>
-   <div class="cta">
-    <a class="btn" href="mailto:mgmt@checomediablue.co.uk">mgmt@checomediablue.co.uk</a>
-    <a class="btn alt" href="/media-kit">View media kit</a>
-   </div>
-  </div>
- </section>
+<section class="sec close" id="contact">
+ <div class="wrap">
+  <svg class="c" viewBox="-118 -122 236 244" aria-hidden="true" data-p="view"><path fill="url(#f1)" d="M0-118 83.100-70 68.400-44.500 0-84z" style="--x:90;--y:-70;--r:50;--i:0"/><path fill="url(#f2)" d="M0-118-102.200-59-72.700-42 0-84z" style="--x:-60;--y:-110;--r:-60;--i:1"/><path fill="url(#f3)" d="M-102.200-59V59L-72.700 42V-42z" style="--x:-130;--y:10;--r:35;--i:2"/><path fill="url(#f4)" d="M-102.200 59 0 118V84L-72.700 42z" style="--x:-70;--y:110;--r:-45;--i:3"/><path fill="url(#f5)" d="M0 118 83.100 70 68.400 44.500 0 84z" style="--x:95;--y:85;--r:60;--i:4"/></svg>
+  <h2 data-rv>Let's work together</h2>
+  <p data-rv>Brand partnerships, review units, launch events or just a hello. Email me directly and I'll reply personally.</p>
+  <div class="btns" data-rv><a class="btn" href="mailto:mgmt@checomediablue.co.uk">mgmt@checomediablue.co.uk</a><a class="btn alt" href="/media-kit">View media kit</a></div>
+ </div>
+</section>
 </main>
-
 <footer>
- <img src="/img/logo.png" alt="Checo Media Blue" width="64" height="64" loading="lazy">
- <p>© <strong>CHECO MEDIA BLUE</strong> — All Rights Reserved</p>
- <div class="fl">
-  <a href="/privacy-policy.html">Privacy Policy</a>
-  <a href="/terms-of-service.html">Terms of Service</a>
-  <a href="/ethics-statement.html">Ethics Statement</a>
-  <button type="button" id="ckset">Cookie settings</button>
+ <div class="wrap">
+  <p class="out">Thanks for watching, I'm CheCoTech, and I'll see you on the next one. Adios.</p>
+  <div class="fl">
+   <a href="/">Home</a>
+   <a href="/media-kit">Media Kit</a>
+   <a href="/privacy-policy">Privacy Policy</a>
+   <a href="/terms-of-service">Terms of Service</a>
+   <a href="/ethics-statement">Ethics Statement</a>
+   <button type="button" data-cookies>Cookie settings</button>
+  </div>
+  <p>© Checo Media Blue. All rights reserved.</p>
  </div>
- <p>Thanks for watching, I'm CheCoTech, and I'll see you on the next one. Adios.</p>
 </footer>
 
-<div id="ck" class="glass" role="dialog" aria-label="Cookie consent">
- <p>We use analytics and social-feed cookies (Microsoft Clarity, Curator.io) to improve your experience. Nothing loads until you accept. See our <a href="/privacy-policy.html">Privacy Policy</a>.</p>
- <div style="display:flex;gap:10px">
-  <button class="btn alt" id="no" type="button">Decline</button>
-  <button class="btn" id="yes" type="button">Accept</button>
- </div>
+<div id="ck" role="dialog" aria-label="Cookie consent">
+ <p>We use analytics and social-feed cookies (Microsoft Clarity, Curator.io, YouTube) to improve your experience. Nothing loads until you accept. See our <a href="/privacy-policy">Privacy Policy</a>.</p>
+ <div class="btns"><button class="btn alt" id="no" type="button">Decline</button><button class="btn" id="yes" type="button">Accept</button></div>
 </div>
-
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Checo Media Blue","url":"https://checomediablue.co.uk","logo":"https://checomediablue.co.uk/img/logo.png","founder":{"@type":"Person","name":"Sandro Pages"},"sameAs":["https://www.youtube.com/@imchecotech","https://www.instagram.com/imchecotech","https://www.threads.com/@imchecotech","https://www.tiktok.com/@imchecotech","https://www.linkedin.com/company/checomediablue","https://www.linkedin.com/in/sandro-pages-scott-007b6b253"]}
+{"@context":"https://schema.org","@type":"Organization","name":"Checo Media Blue","url":"https://checomediablue.co.uk","logo":"https://checomediablue.co.uk/img/logo.png","founder":{"@type":"Person","name":"Sandro Pages Scott"},"sameAs":["https://www.youtube.com/@imchecotech","https://www.instagram.com/imchecotech","https://www.threads.com/@imchecotech","https://www.tiktok.com/@imchecotech","https://www.linkedin.com/company/checomediablue","https://www.linkedin.com/in/sandro-pages-scott-007b6b253"]}
 </script>
-
-<script>
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-
-/* mobile dock = copy of main links */
-$('#dock').innerHTML=$('#links').innerHTML;
-
-/* active section */
-const navA=$$('.links a,.dock a');
-const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)navA.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
-$$('section[id]').forEach(s=>spy.observe(s));
-
-/* stats count up once when scrolled into view (final numbers stay in the HTML for no-JS and reduced motion) */
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
- const io=new IntersectionObserver(es=>es.forEach(e=>{
-  if(!e.isIntersecting)return;io.unobserve(e.target);
-  const el=e.target,full=el.dataset.full,n=parseInt(full.replace(/\D/g,''),10),plus=full.endsWith('+'),t0=performance.now(),D=1200;
-  (function f(t){const k=Math.min((t-t0)/D,1),v=Math.round(n*(1-Math.pow(1-k,3)));el.textContent=v.toLocaleString('en-GB')+(k===1&&plus?'+':'');if(k<1)requestAnimationFrame(f)})(t0);
- }),{threshold:.6});
- $$('.stats b').filter(b=>/^[\d,]+\+?$/.test(b.textContent.trim())).forEach(b=>{b.dataset.full=b.textContent;b.textContent='0';io.observe(b)});
-}
-
-/* consent: nothing tracking-related loads before Accept */
-const K='cmb_cookie_consent',ck=$('#ck');
-function track(){
- if(window.__t)return;window.__t=1;
- (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","vhyyywg975");
- document.documentElement.classList.add('cc');
- ['112e43ea-27f3-4ffa-9b74-e359d51cf19e','feff6c3b-311c-46c5-8036-6eef7b176719'].forEach(id=>{const cs=document.createElement('script');cs.src='https://cdn.curator.io/published/'+id+'.js';cs.async=true;cs.charset='UTF-8';document.body.appendChild(cs)});
-}
-let c=null;try{c=localStorage.getItem(K)}catch(e){}
-if(c==='accepted')track();else if(!c)setTimeout(()=>ck.classList.add('show'),1200);
-$('#yes').onclick=()=>{try{localStorage.setItem(K,'accepted')}catch(e){}ck.classList.remove('show');track()};
-$('#no').onclick=()=>{try{localStorage.setItem(K,'declined')}catch(e){}ck.classList.remove('show');if(window.__t)location.reload()};
-$('#ckset').onclick=()=>ck.classList.add('show');
-if(location.hash==='#cookies')ck.classList.add('show');
-</script>
+<script src="/js/site.js" defer></script>
 </body>
 </html>
